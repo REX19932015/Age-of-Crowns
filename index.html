@@ -276,6 +276,8 @@ body.inmenu #vig{opacity:.6}
 <link rel="stylesheet" href="css/seasons.css">
 <script src="js/config.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<style>body.aocLoading #title .field,body.aocLoading #title .tbtns{display:none!important}body:not(.aocLoading) #aocPrep{display:none}</style>
+<script>document.documentElement.classList.add("js");addEventListener("DOMContentLoaded",()=>{document.body.classList.add("aocLoading");const t=setInterval(()=>{if(window.AOC&&AOC.state&&AOC.state!=="loading"){document.body.classList.remove("aocLoading");clearInterval(t);}},250);});</script>
 </head>
 <body>
 <canvas id="c" tabindex="0"></canvas><div id="vig"></div>
@@ -320,7 +322,7 @@ body.inmenu #vig{opacity:.6}
     <div class="field"><label>Coat</label><div class="sw" id="coats"></div></div>
     <div class="field"><label for="hatSel">Hat</label><select id="hatSel" class="tsel"></select> <span style="color:#aab3bf;font-size:14px">More options in the wardrobe (K) once you start.</span></div>
     <div class="field"><label>Where your tale begins</label><div class="kgrid" id="kgrid"></div></div>
-    <div class="tbtns"><button class="big" id="bNew">Begin your tale</button><button class="big alt hidden" id="bCont">Continue saved tale</button><button class="big alt" id="bTrailer">▶ Watch the trailer</button></div>
+    <div id="aocPrep" style="margin:10px 0;color:#e9d9a6;font-size:16px">Preparing the realm… the sign-in appears as soon as the world is ready.</div><div class="tbtns"><button class="big" id="bNew">Begin your tale</button><button class="big alt hidden" id="bCont">Continue saved tale</button><button class="big alt" id="bTrailer">▶ Watch the trailer</button></div>
     <div class="ctl">WASD move · Shift run · Space jump · V lock mouse &amp; aim · Left click fire · F bayonet · E talk / board / land · 1 tonic · M map · J journal · ` admin</div>
   </div>
 </div>

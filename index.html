@@ -1387,6 +1387,8 @@ function buildTerrain(){
   if(vP.y>.003){vec4 t=tfxS(1.,uvW*.23,dxW*.23,dyW*.23);tfxB(C,tH,tB,tR,t,pow(t.rgb,vec3(2.2))*1.2,vP.y,.9,.96);}
   if(vP.z>.003){vec4 t=tfxS(2.,uvW*.34,dxW*.34,dyW*.34);tfxB(C,tH,tB,tR,t,pow(t.rgb,vec3(2.2))*1.15,vP.z,.8,.92);}
   if(wDirt>.003){vec4 t=tfxS(3.,uvW*.27,dxW*.27,dyW*.27);tfxB(C,tH,tB,tR,t,pow(t.rgb,vec3(2.2))*mix(vec3(1.15),min(vc/vec3(0.0863,0.0571,0.0366),vec3(4.)),.3),wDirt,1.7,.93);}
+  float wPave=(1.-smoothstep(.05,.11,mx-mn))*smoothstep(.17,.24,lum)*(1.-smoothstep(.42,.5,mn))*(1.-wRock)*(1.-wSnow)*step(2.,vWP.y);
+  if(wPave>.003){vec4 t=tfxS(7.,uvW*.42,dxW*.42,dyW*.42);tfxB(C,tH,tB,tR,t,pow(t.rgb,vec3(2.2))*mix(vec3(1.),min(vc/vec3(0.2019,0.1869,0.1629),vec3(3.)),.5),wPave,1.5,.88);}
   if(wSand>.003){vec4 t=tfxS(6.,uvW*.17,dxW*.17,dyW*.17);tfxB(C,tH,tB,tR,t,pow(t.rgb,vec3(2.2))*mix(vec3(1.),min(vc/vec3(0.4467,0.3199,0.1565),vec3(3.)),.6),wSand,.7,.9);}
   if(wRock>.003){vec3 bw=pow(abs(vWN),vec3(4.));bw/=bw.x+bw.y+bw.z;vec3 q=vWP*.14;
    vec4 t=textureGrad(uSplat,vec3(q.zy,4.),dxP.zy*.14,dyP.zy*.14)*bw.x+textureGrad(uSplat,vec3(q.xz,4.),dxP.xz*.14,dyP.xz*.14)*bw.y+textureGrad(uSplat,vec3(q.xy,4.),dxP.xy*.14,dyP.xy*.14)*bw.z;
@@ -1985,7 +1987,7 @@ let grassIM=null,flowerIM=null,grassC={x:1e9,z:1e9};
 function initGrass(){grassIM=new THREE.InstancedMesh(grassGeo(AT.grass,1.7,1.25),matGrass,GRN);flowerIM=new THREE.InstancedMesh(grassGeo(AT.flower,1.6,1.15),matGrass,Math.round(GRN*.15));
  for(const m of[grassIM,flowerIM]){m.instanceColor=new THREE.InstancedBufferAttribute(new Float32Array(m.instanceMatrix.count*3).fill(1),3);m.instanceColor.setUsage(THREE.DynamicDrawUsage);m.frustumCulled=false;m.receiveShadow=true;m.count=0;m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);scene.add(m);}}
 const _gm=new THREE.Matrix4(),_gc=new THREE.Color();
-function updateGrass(fx,fz,force){if(!TFX.busy&&window.AOC_TEX)tfxLoad();updateClutter(fx,fz,force);updateHiVeg(fx,fz);if(!force&&Math.hypot(fx-grassC.x,fz-grassC.z)<7)return;grassC={x:fx,z:fz};let n=0,f=0;const fmax=flowerIM.instanceMatrix.count;
+function updateGrass(fx,fz,force){if(!TFX.busy&&window.AOC_TEX)tfxLoad();if(!BFX.busy&&window.AOC_BTEX)bfxLoad();updateClutter(fx,fz,force);updateHiVeg(fx,fz);if(!force&&Math.hypot(fx-grassC.x,fz-grassC.z)<7)return;grassC={x:fx,z:fz};let n=0,f=0;const fmax=flowerIM.instanceMatrix.count;
  const g0=Math.floor((fx-GRR)/GRS),g1=Math.ceil((fx+GRR)/GRS),h0=Math.floor((fz-GRR)/GRS),h1=Math.ceil((fz+GRR)/GRS);
  for(let gi=g0;gi<=g1;gi++)for(let gj=h0;gj<=h1;gj++){if(n>=GRN)break;const x=(gi+hash2(gi,gj))*GRS,z=(gj+hash2(gj+91,gi-7))*GRS;const d=Math.hypot(x-fx,z-fz);if(d>GRR)continue;
   const idx=gIdx(x,z);const dens=GM[idx];if(dens<=0||hash2(gi*3+1,gj*5-2)>dens)continue;const y=heightAt(x,z);if(y<1.2)continue;
@@ -2204,6 +2206,65 @@ archMat.onBeforeCompile=sh=>{sh.uniforms.uDet={value:detailTex};
  vec3 an=abs(vWN2);float tx=an.x>an.y&&an.x>an.z?texture2D(uDet,vWP2.zy*.35).r:(an.z>an.y?texture2D(uDet,vWP2.xy*.35).r:texture2D(uDet,vWP2.xz*.35).r);
  diffuseColor.rgb*=.84+.3*tx;`);};
 archMat.customProgramCacheKey=()=>'arch';
+
+// ================= BUILDINGS: photo-style materials with relief, weathering and glass (js/building-tex.js, async) =================
+const BFX={ready:false,busy:false,tex:{},u:{uBP:{value:null},uBS:{value:null},uBPH:{value:null},uBSH:{value:null},uBT:{value:null},uBTH:{value:null}}};
+const BFX_BUMP={plaster:.012,stone:.035,wood:.02,tile:.045,slate:.03,thatch:.04};
+function bfxLoad(){const D=window.AOC_BTEX;if(!D||BFX.busy)return;BFX.busy=true;
+ const ld=src=>new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src='data:image/jpeg;base64,'+src;});
+ const mk=(im,srgb)=>{const t=new THREE.Texture(im);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());if(srgb)t.encoding=THREE.sRGBEncoding;t.needsUpdate=true;return t;};
+ (async()=>{try{for(const k in D){const ims=await Promise.all([ld(D[k][0]),ld(D[k][1])]);BFX.tex[k]={c:mk(ims[0],true),h:mk(ims[1],false)};}
+  BFX.u.uBP.value=BFX.tex.plaster.c;BFX.u.uBPH.value=BFX.tex.plaster.h;BFX.u.uBS.value=BFX.tex.stone.c;BFX.u.uBSH.value=BFX.tex.stone.h;BFX.u.uBT.value=BFX.tex.tile.c;BFX.u.uBTH.value=BFX.tex.tile.h;
+  BFX.ready=true;bfxApply();}catch(e){console.warn('building textures failed',e);}})();}
+function bfxApply(){if(!BFX.ready)return;
+ if(HTXM)for(const k in HTXM){const m=HTXM[k],t=BFX.tex[k];if(!t||m.map===t.c)continue;m.map=t.c;m.bumpMap=t.h;m.bumpScale=BFX_BUMP[k]||.02;m.needsUpdate=true;}
+ archMat.defines=Object.assign({},archMat.defines||{},{BFX:''});archMat.needsUpdate=true;}
+// grime where walls meet the ground, rain streaks down walls, moss on roofs
+const BFX_GLSL_COMMON=`uniform sampler2D uHT;uniform sampler2D uDetW;varying vec3 vBW;varying vec3 vBN;
+ float bfxGround(vec3 p){vec2 hu=((p.xz+${HALF.toFixed(1)})/${CS.toFixed(4)}+.5)/${N}.;return texture2D(uHT,hu).r*30.-25.;}`;
+function bfxWeatherGLSL(roof){return `
+ {float th=bfxGround(vBW);float vert=1.-abs(vBN.y);float n1=texture2D(uDetW,vBW.xz*.37+vBW.y*.11).r;
+  float gnd=(1.-smoothstep(.0,2.1,vBW.y-th))*vert;diffuseColor.rgb*=1.-gnd*(.34+.22*n1);
+  float stk=smoothstep(.56,.86,texture2D(uDetW,vec2((vBW.x+vBW.z)*1.25,vBW.y*.05)).r)*vert;diffuseColor.rgb*=1.-stk*vec3(.12,.13,.16);
+  ${roof?'float up=smoothstep(.25,.7,vBN.y);float mo=smoothstep(.6,.82,texture2D(uDetW,vBW.xz*.23).r)*up;diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.14,.2,.06),mo*.5);':''}}`;}
+function bfxWeather(m,kind){const roof=kind==='tile'||kind==='slate'||kind==='thatch';
+ m.onBeforeCompile=sh=>{sh.uniforms.uHT={value:heightTex};sh.uniforms.uDetW={value:detailTex};
+  sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vBW;varying vec3 vBN;').replace('#include <begin_vertex>','#include <begin_vertex>\nvBW=(modelMatrix*vec4(transformed,1.)).xyz;vBN=normalize(mat3(modelMatrix)*objectNormal);');
+  sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\n'+BFX_GLSL_COMMON).replace('#include <color_fragment>','#include <color_fragment>'+bfxWeatherGLSL(roof));};
+ m.customProgramCacheKey=()=>'htx'+kind;}
+function bfxHouseMats(){for(const k in HTXM){bfxWeather(HTXM[k],k);}bfxApply();}
+// castles, walls, towers, civic halls and every other built thing: masonry or lime plaster picked by colour, relief and grime
+archMat.onBeforeCompile=sh=>{sh.uniforms.uDet={value:detailTex};sh.uniforms.uHT={value:heightTex};sh.uniforms.uDetW={value:detailTex};Object.assign(sh.uniforms,BFX.u);
+ sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vWP2;varying vec3 vWN2;varying vec3 vBW;varying vec3 vBN;').replace('#include <begin_vertex>','#include <begin_vertex>\nvWP2=(modelMatrix*vec4(transformed,1.)).xyz;vWN2=normalize(mat3(modelMatrix)*objectNormal);vBW=vWP2;vBN=vWN2;');
+ sh.fragmentShader=sh.fragmentShader.replace('#include <common>',`#include <common>
+ uniform sampler2D uDet;varying vec3 vWP2;varying vec3 vWN2;`+BFX_GLSL_COMMON+`
+ #ifdef BFX
+ uniform sampler2D uBP,uBS,uBPH,uBSH,uBT,uBTH;
+ vec4 bfxTri(sampler2D t,vec3 q,vec3 w){return texture2D(t,q.zy)*w.x+texture2D(t,q.xz)*w.y+texture2D(t,q.xy)*w.z;}
+ #endif`).replace('#include <color_fragment>',`#include <color_fragment>
+ float tH2=0.;
+ #ifdef BFX
+ {vec3 an=abs(normalize(vWN2));vec3 bw=pow(an,vec3(6.));bw/=bw.x+bw.y+bw.z;vec3 vc=diffuseColor.rgb;
+  float lum=dot(vc,vec3(.3,.59,.11)),sat=max(vc.r,max(vc.g,vc.b))-min(vc.r,min(vc.g,vc.b));
+  float useS=(1.-smoothstep(.07,.2,sat))*(1.-smoothstep(.42,.62,lum));
+  vec3 qs=vWP2*(1./2.2),qp=vWP2*(1./2.8);
+  vec3 sc=bfxTri(uBS,qs,bw).rgb,pc=bfxTri(uBP,qp,bw).rgb;float sh_=bfxTri(uBSH,qs,bw).r,ph=bfxTri(uBPH,qp,bw).r;
+  vec3 det=mix(pow(pc,vec3(2.2))/vec3(.705,.661,.581),pow(sc,vec3(2.2))/vec3(.368,.336,.297),useS);
+  diffuseColor.rgb*=mix(vec3(1.),det,mix(.5,.85,useS));tH2=mix(ph*.3,sh_,useS);
+  vec3 nn=normalize(vWN2);float wR=smoothstep(.22,.38,nn.y)*(1.-smoothstep(.9,.97,nn.y))*(1.-useS*.7);
+  if(wR>.01){vec3 tg=normalize(vec3(-nn.z,0.,nn.x));vec3 bt=cross(nn,tg);vec2 ru=vec2(dot(vWP2,tg),-dot(vWP2,bt))/1.4;vec4 tt=texture2D(uBT,ru);float tth=texture2D(uBTH,ru).r;
+   diffuseColor.rgb=mix(diffuseColor.rgb,vc*pow(tt.rgb,vec3(2.2))/vec3(.5732,.5204,.453)*.95,wR);tH2=mix(tH2,tth*1.3,wR);}}
+ #else
+ {vec3 an=abs(vWN2);float tx=an.x>an.y&&an.x>an.z?texture2D(uDet,vWP2.zy*.35).r:(an.z>an.y?texture2D(uDet,vWP2.xy*.35).r:texture2D(uDet,vWP2.xz*.35).r);
+  diffuseColor.rgb*=.84+.3*tx;}
+ #endif`+bfxWeatherGLSL(false)).replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
+ #ifdef BFX
+ {vec2 dH=vec2(dFdx(tH2),dFdy(tH2))*.035*(1.-smoothstep(25.,70.,length(vViewPosition)));vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition);vec3 R1=cross(sy,normal),R2=cross(normal,sx);float det=dot(sx,R1);normal=normalize(abs(det)*normal-sign(det)*(dH.x*R1+dH.y*R2));}
+ #endif`);};
+archMat.customProgramCacheKey=()=>'arch'+(BFX.ready?'b':'');
+// window glass: dark, smooth and reflective by day; the night glow is unchanged
+winMat.color.set(LC('#1d2731'));winMat.roughness=.08;winMat.metalness=.55;winMat.envMapIntensity=1.2;
+
 const flameMat=new THREE.MeshBasicMaterial({color:LC('#ffb347').clone()});
 const FLAGS=[];const DOORS=[];const ROOMS={};const FLAGMAT=[];const FLAMES=[];const GLOWS=[];
 function flagTex(ki){return canvasTex(128,80,(x)=>{const k=ki>=0?K[ki]:NEUTRAL;x.fillStyle=k.coat;x.fillRect(0,0,128,80);x.strokeStyle=k.trim;x.lineWidth=6;x.strokeRect(4,4,120,72);x.fillStyle=k.trim;x.strokeStyle=k.trim;x.lineWidth=4;x.lineCap='round';const cx=64,cy=40;
@@ -2255,7 +2316,7 @@ function houseTex(kind){const S=512,c=document.createElement('canvas');c.width=c
  else if(kind==='thatch'){x.fillStyle='#9a8a62';x.fillRect(0,0,S,S);const rows=6;for(let rw=0;rw<rows;rw++){const y0=rw*S/rows;for(let i=0;i<900;i++){const px=r()*S,len=S/rows*(.8+r()*.5);const v=150+r()*80|0;x.strokeStyle=`rgba(${v},${v-20|0},${v-70|0},.75)`;x.lineWidth=1+r()*1.6;x.beginPath();x.moveTo(px,y0);x.lineTo(px+(r()-.5)*6,y0+len);x.stroke();}
    x.fillStyle='rgba(30,20,8,.4)';x.fillRect(0,y0+S/rows-5,S,5);}}
  const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.encoding=THREE.sRGBEncoding;t.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());return t;}
-function htxInit(){if(HTXM)return;HTXM={};const rough={plaster:.92,stone:.95,wood:.85,tile:.78,slate:.7,thatch:1};for(const k of['plaster','stone','wood','tile','slate','thatch']){HTXM[k]=new THREE.MeshStandardMaterial({vertexColors:true,map:houseTex(k),roughness:rough[k]});HTX[k]=new VB();}}
+function htxInit(){if(HTXM)return;HTXM={};const rough={plaster:.92,stone:.95,wood:.85,tile:.78,slate:.7,thatch:1};for(const k of['plaster','stone','wood','tile','slate','thatch']){HTXM[k]=new THREE.MeshStandardMaterial({vertexColors:true,map:houseTex(k),roughness:rough[k]});HTX[k]=new VB();}bfxHouseMats();}
 function flushHouses(){if(!HTXM||!HTX._dirty)return;for(const k in HTXM){const V=HTX[k];if(!V.p.length)continue;const m=new THREE.Mesh(V.geometry(),HTXM[k]);V._mesh=m;m.castShadow=true;m.receiveShadow=true;scene.add(m);HTX[k]=new VB();}HTX._dirty=false;}
 let _TBD=null;function _tbd(){if(_TBD)return _TBD;const mk=g0=>{const g=g0.toNonIndexed();const f=[];for(let i=0;i<g.attributes.position.count;i++)f.push(Math.floor(i/6));return{p:g.attributes.position.array,n:g.attributes.normal.array,u:g.attributes.uv.array,f};};_TBD={b:mk(new THREE.BoxGeometry(1,1,1).translate(0,.5,0)),c:mk(new THREE.BoxGeometry(1,1,1))};return _TBD;}
 // a box whose texture tiles at a real-world scale (ts = metres per texture repeat)
@@ -2264,7 +2325,7 @@ function tbx(V,col,M,w,h,d,ts,col2,centered){const D=centered?_tbd().c:_tbd().b;
   if(c2){const t=centered?y+.5:y;V.c.push(c2.r+(c1.r-c2.r)*t,c2.g+(c1.g-c2.g)*t,c2.b+(c1.b-c2.b)*t);}else V.c.push(c1.r,c1.g,c1.b);const s=sc[fa[k]];V.u.push(ua[j]*s[0]/ts,ua[j+1]*s[1]/ts);}}
 const HSTY=[// per style: wall material, wall tint, trim, frame, shutters, roof material, roof tint, quoins, timber framing
  {wm:'plaster',wall:'#e3d3b0',trim:'#8c8273',frame:'#efe8da',shut:'#4a6a3a',rm:'tile',roof:'#b06040',quoin:true},
- {wm:'stone',wall:'#c3c9d0',trim:'#6d7480',frame:'#f2f2ee',shut:'#2f4f7a',rm:'slate',roof:'#eef2f6',gableWood:'#7a5a3a'},
+ {wm:'stone',wall:'#c6c7c6',trim:'#6d7480',frame:'#f2f2ee',shut:'#2f4f7a',rm:'slate',roof:'#eef2f6',gableWood:'#7a5a3a'},
  {wm:'plaster',wall:'#ece2c8',trim:'#7e776c',frame:'#3a2818',shut:'#7a2420',rm:'tile',roof:'#8a3a2a',timber:'#3d2a1a'},
  {wm:'plaster',wall:'#d9b886',trim:'#8a6a44',frame:'#5a3e22',shut:'#2e6b3a',rm:'thatch',roof:'#c9a860',posts:'#6a4a2a'},
  {wm:'plaster',wall:'#f4efe4',trim:'#d4ccbb',frame:'#e8e2d6',shut:'#1d5e73',rm:'tile',roof:'#2b8f97',flat:true}];
@@ -2297,6 +2358,7 @@ function house0(b,wb,x,z,ry,ki,opt){
  else{const pit=hs.rm==='slate'?.95:.72+hv*.15;const ph=d/2*Math.tan(pit);const o=.5,os=.45,th=.26;const Ls=(d/2+o)/Math.cos(pit);
   for(const s of[-1,1]){const cz=s*((d/2+o)/2),cy=top+ph-(d/2+o)/2*Math.tan(pit)+th*.5;tbx(RM,rcol,L(f,0,cy,cz,w+2*os,th,Ls,s*pit,0,0),w+2*os,th,Ls,hs.rm==='slate'?1.6:1.4,null,true);
    for(const sx of[-1,1])tbx(WD,hs.gableWood||'#4a3424',L(f,sx*(w/2+os),cy-.05,cz,.12,.34,Ls,s*pit,0,0),.12,.34,Ls,1,null,true);}
+  if(!skip)for(const s of[-1,1]){const ez=s*(d/2+o-.02),ey=top+ph-(d/2+o)*Math.tan(pit)-.08;b.add(GB.cylc,'#55524c',L(f,0,ey,ez,.11,w+2*os,.11,0,0,PI/2));const px=s*(w/2+.12);b.add(GB.cylc,'#4d4a45',L(f,px,ey/2+.3,s*(d/2+.14),.07,ey-.6,.07));b.add(GB.cylc,'#4d4a45',L(f,px,ey-.15,s*(d/2+o*.55),.07,o*.8,.07,PI/2,0,0));b.add(GB.box,'#4d4a45',L(f,px,.6,s*(d/2+.28),.18,.12,.4));}
   tbx(RM,shadeHex(rcol,.82),L(f,0,top+ph+th*.6,0,w+2*os+.1,.22,.42),w+2*os,.22,.42,.8,null,true);
   const gm=hs.gableWood?WD:WM;gm.add(GB.prism,hs.gableWood||wc,L(f,0,top,0,w-.02,ph,d,0,0,0),null,[0,0,d/1.4,ph/1.4]);
   // chimney with pots
@@ -7862,6 +7924,7 @@ setTimeout(()=>{try{boot();}catch(err){console.error(err);$('loading').innerHTML
 })();
 </script>
 <script src="js/terrain-tex.js" async></script>
+<script src="js/building-tex.js" async></script>
 <script src="js/net.js"></script>
 <script src="js/seasons.js"></script>
 <div id="devPanel" class="hidden" role="dialog" aria-label="Developer Portal"></div>

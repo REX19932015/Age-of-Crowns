@@ -88,8 +88,9 @@
   function titleCol() { const t = $('title'); return t && t.querySelector('.tcol'); }
   function setTitleFields(show) {
     const col = titleCol(); if (!col) return;
-    for (const el of col.children) { if (el.id === 'aocAuth' || el.classList.contains('logo') || el.classList.contains('intro')) continue; el.style.display = show ? '' : 'none'; }
+    for (const el of col.children) { if (el.id === 'aocAuth' || el.id === 'aocPrep' || el.classList.contains('logo') || el.classList.contains('intro')) continue; el.style.display = show ? '' : 'none'; }
     const bc = $('bCont'); if (bc && HOOK.online) bc.style.display = 'none';
+    document.body.classList.toggle('aocFields', !!show);
   }
   function authBox() {
     let box = $('aocAuth'); if (box) return box;
@@ -106,8 +107,7 @@
       <div class="aocrow"><input id="aocEmail" type="email" autocomplete="email" placeholder="Email"></div>
       <div class="aocrow"><input id="aocPass" type="password" autocomplete="current-password" placeholder="Password (at least 6 characters)"></div>
       <div class="aocrow"><button class="big" id="aocIn">Sign in</button><button class="big alt" id="aocUp">Create account</button></div>
-      <div id="aocAuthMsg" class="aocmsg"></div>
-      <button class="aoclink" id="aocOff">Play offline instead (single player, saved in this browser)</button>`;
+      <div id="aocAuthMsg" class="aocmsg"></div>`;
     authMsg(note || '');
     const go = async up => {
       const email = $('aocEmail').value.trim(), password = $('aocPass').value;
@@ -122,7 +122,6 @@
     };
     $('aocIn').onclick = () => go(false); $('aocUp').onclick = () => go(true);
     $('aocPass').addEventListener('keydown', e => { if (e.key === 'Enter') go(false); });
-    $('aocOff').onclick = () => { N.noRetry = true; box.remove(); setTitleFields(true); };
   }
   function showSignedIn(text) {
     const box = authBox(); if (!box) return;
@@ -272,6 +271,7 @@
   // the corps a soldier serves in comes from the server; the game dresses and arms them from it
   function syncCorps() { try { const p = P(); if (!p) return; const c = N.mil && N.mil.corps ? N.mil.corps : 'line'; if (N.mil && typeof N.mil.army === 'number') { p.army = N.mil.army; p.rank = N.mil.rank; } if (p.corps !== c) { p.corps = c; if (N.entered) A().outfit(); } } catch (e) {} }
   function enterNow(m) {
+      if (window.AOC && AOC.state === 'loading') { if (!N.entered) showSignedIn('Signed in. The realm is still being built; you will enter as soon as it is ready…'); const pb = $('aocPlay'); if (pb) { pb.disabled = true; pb.textContent = 'Preparing the realm…'; } clearInterval(N.enterWait); N.enterWait = setInterval(() => { if (AOC.state !== 'loading') { clearInterval(N.enterWait); enterNow(m); } }, 300); return; }
       if (!N.entered) {
         N.entered = true; const box = $('aocAuth'); if (box) box.remove();
         A().startGame(m.save, !N.creating);
@@ -835,5 +835,5 @@
   }
   // console / debugging handle: AOC_NET.state, AOC_NET.say('global','hi')
   window.AOC_NET = { get state() { return N; }, connect, play: playFromHome, say: (ch, body, to) => send({ t: 'chat', ch, body, to }), send };
-  const wait = setInterval(() => { if (window.AOC && window.AOC.state && window.AOC.state !== 'loading' && $('title')) { clearInterval(wait); start(); } }, 200);
+  const wait = setInterval(() => { if (window.AOC && window.AOC.state && $('title') && titleCol()) { clearInterval(wait); start(); } }, 200);
 })();

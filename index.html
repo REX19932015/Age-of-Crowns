@@ -1338,7 +1338,7 @@ function buildTerrain(){
   if(h>0.6){let rd=1e9;for(const s of ROADS){const d=segDist(x,z,s[0].x,s[0].z,s[1].x,s[1].z);if(d<rd)rd=d;}t=(1-smooth(2.5,5.5,rd))*0.88;if(t>0){cr=lerp(cr,road.r,t);cg=lerp(cg,road.g,t);cb=lerp(cb,road.b,t);gmask*=1-smooth(.1,.5,t);}
    for(const T0 of TRAILS){if(Math.abs(x-T0.cx)>T0.R||Math.abs(z-T0.cz)>T0.R)continue;let td=1e9;for(let i=0;i<T0.pts.length-1;i++){const d=segDist(x,z,T0.pts[i].x,T0.pts[i].z,T0.pts[i+1].x,T0.pts[i+1].z);if(d<td)td=d;}const tt=(1-smooth(1.2,2.8,td))*.8;if(tt>0){cr=lerp(cr,dirt.r,tt);cg=lerp(cg,dirt.g,tt);cb=lerp(cb,dirt.b,tt);gmask*=1-tt;}}}
   {const gw=grandW(x,z);if(gw>0&&h>1){const pv=vnoise(x*.35,z*.35);const tt=gw*(slope<.16?.9:.65);const pc=slope<.16?pave:rkCol;cr=lerp(cr,pc.r*(.88+pv*.24),tt);cg=lerp(cg,pc.g*(.88+pv*.24),tt);cb=lerp(cb,pc.b*(.88+pv*.24),tt);gmask*=1-tt;}}
-  for(const f of FLATS){if(f.keep)continue;const d=Math.hypot(x-f.x,z-f.z);if(d<f.r){const tt=(1-smooth(f.r*0.55,f.r,d))*(f.r>30?0.85:0.6);const pc=f.r>30?pave:dirt;cr=lerp(cr,pc.r,tt);cg=lerp(cg,pc.g,tt);cb=lerp(cb,pc.b,tt);gmask*=1-tt;}}
+  for(const f of FLATS){if(f.keep)continue;const d=Math.hypot(x-f.x,z-f.z);if(d<f.r){const tt=(1-smooth(f.r*0.55,f.r,d))*(f.r>12?0.85:0.6);const pc=f.r>12?pave:dirt;cr=lerp(cr,pc.r,tt);cg=lerp(cg,pc.g,tt);cb=lerp(cb,pc.b,tt);gmask*=1-tt;}}
   const ao=0.85+0.15*ny;cols[i*3]=cr*ao;cols[i*3+1]=cg*ao;cols[i*3+2]=cb*ao;TCOL[i*3]=cr;TCOL[i*3+1]=cg;TCOL[i*3+2]=cb;
   {let kb=0;for(let k=1;k<4;k++)if(bw[k]>bw[kb])kb=k;let fo=0,di=0,mo=0;
    if(h>1.2&&gmask>.04){const fd=fbm(x*.0035+5,z*.0035-3,3);
@@ -2264,6 +2264,36 @@ archMat.onBeforeCompile=sh=>{sh.uniforms.uDet={value:detailTex};sh.uniforms.uHT=
 archMat.customProgramCacheKey=()=>'arch'+(BFX.ready?'b':'');
 // window glass: dark, smooth and reflective by day; the night glow is unchanged
 winMat.color.set(LC('#1d2731'));winMat.roughness=.08;winMat.metalness=.55;winMat.envMapIntensity=1.2;
+
+// ================= ARCHITECTURAL DETAIL ON EVERY BUILDING =================
+// Any upright building-sized block gets a stone plinth at ground level, corner pilasters (and buttresses along long walls),
+// string courses between storeys and a two-step cornice; every tower gets a plinth ring, banding, a corbel ring and arrow slits.
+const _vbAdd=VB.prototype.add,_dp=new V3(),_dq=new THREE.Quaternion(),_ds=new V3(),_du=new V3(),_do=new V3(),_dmm=new THREE.Matrix4(),_dsz=new V3();
+const ARCHDET={on:true,n:0};
+function _dPart(v,geo,col,base,q,lx,ly,lz,w,h,d,rq){_do.set(lx,ly,lz).applyQuaternion(q).add(base);_dsz.set(w,h,d);_dmm.compose(_do,rq||q,_dsz);_vbAdd.call(v,geo,col,_dmm);}
+function _dCol(col,k){return typeof col==='string'?shadeHex(col,k):col;}
+function archBoxDetail(v,col,m){m.decompose(_dp,_dq,_ds);const sx=_ds.x,sy=_ds.y,sz=_ds.z;if(sy<3||sx<3||sz<3||sy>70||sx>90||sz>90)return;_du.set(0,1,0).applyQuaternion(_dq);if(_du.y<.985)return;
+ if(typeof col==='string'&&/^#0|^#1[0-9a-f]/i.test(col))return;
+ const base=_dp.clone(),q=_dq.clone(),cTrim=_dCol(col,.84),cBand=_dCol(col,.9),cPil=_dCol(col,.95),cPl=_dCol(col,.72);ARCHDET.n++;
+ const g=heightAt(base.x,base.z),gy=Math.max(0,g-base.y-.3);
+ if(gy<sy-1)_dPart(v,GB.box,cPl,base,q,0,gy,0,sx+.26,Math.min(.95,sy-gy-.5),sz+.26);
+ _dPart(v,GB.box,cTrim,base,q,0,sy-.32,0,sx+.4,.32,sz+.4);_dPart(v,GB.box,cBand,base,q,0,sy-.6,0,sx+.2,.2,sz+.2);
+ for(let y=gy+3.4;y<sy-1.6;y+=3.4)_dPart(v,GB.box,cBand,base,q,0,y,0,sx+.14,.16,sz+.14);
+ const pw=Math.min(.55,Math.max(.32,Math.min(sx,sz)*.05)),ph=sy-.3-gy;
+ for(const ax of[-1,1])for(const az of[-1,1])_dPart(v,GB.box,cPil,base,q,ax*(sx/2-pw/2+.07),gy,az*(sz/2-pw/2+.07),pw,ph,pw);
+ if(sx>13){const n=Math.floor(sx/6.5);for(let i=1;i<n;i++){const lx=-sx/2+i*sx/n;for(const az of[-1,1])_dPart(v,GB.box,cPil,base,q,lx,gy,az*(sz/2+.08),pw*.85,ph,.3);}}
+ if(sz>13){const n=Math.floor(sz/6.5);for(let i=1;i<n;i++){const lz=-sz/2+i*sz/n;for(const ax of[-1,1])_dPart(v,GB.box,cPil,base,q,ax*(sx/2+.08),gy,lz,.3,ph,pw*.85);}}}
+const _rq=new THREE.Quaternion(),_ry=new V3(0,1,0);
+function archCylDetail(v,col,m){m.decompose(_dp,_dq,_ds);const r=Math.min(_ds.x,_ds.z),h=_ds.y;if(r<1.6||r>22||h<4||h>90||Math.abs(_ds.x-_ds.z)>.25*r)return;_du.set(0,1,0).applyQuaternion(_dq);if(_du.y<.985)return;
+ if(typeof col==='string'&&/^#0|^#1[0-9a-f]/i.test(col))return;
+ const base=_dp.clone(),q=_dq.clone(),cB=_dCol(col,.88),cT=_dCol(col,.8),cPl=_dCol(col,.72);ARCHDET.n++;
+ const g=heightAt(base.x,base.z),gy=Math.max(0,g-base.y-.3);
+ if(gy<h-1)_dPart(v,GB.cyl,cPl,base,q,0,gy,0,r+.22,Math.min(.9,h-gy-.5),r+.22);
+ for(let y=gy+3.8;y<h-1.4;y+=3.8)_dPart(v,GB.cyl,cB,base,q,0,y,0,r+.09,.17,r+.09);
+ _dPart(v,GB.cyl,cT,base,q,0,h-.55,0,r+.28,.38,r+.28);
+ if(h-gy>7){const nA=Math.max(3,Math.round(r*1.6));for(let lv=0;lv<2;lv++){const y=gy+(h-gy)*(.35+lv*.3);for(let i=0;i<nA;i++){const a=(i+lv*.5)/nA*TAU;_rq.setFromAxisAngle(_ry,PI/2-a).premultiply(q);
+   _dPart(v,GB.box,'#17130f',base,q,Math.cos(a)*(r-.02),y,Math.sin(a)*(r-.02),.32,1.1,.2,_rq);}}}}
+VB.prototype.add=function(geo,col,m,col2,rect){_vbAdd.call(this,geo,col,m,col2,rect);if(ARCHDET.on&&m&&!this._noDet){if(geo===GB.box)archBoxDetail(this,col,m);else if(geo===GB.cyl)archCylDetail(this,col,m);}return this;};
 
 const flameMat=new THREE.MeshBasicMaterial({color:LC('#ffb347').clone()});
 const FLAGS=[];const DOORS=[];const ROOMS={};const FLAGMAT=[];const FLAMES=[];const GLOWS=[];

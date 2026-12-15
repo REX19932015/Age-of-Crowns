@@ -6,7 +6,7 @@
 <title>Age of Crowns</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 :root{
@@ -27,10 +27,10 @@ body.soft #c{cursor:none}
 .hidden{display:none!important}
 button{font:inherit;cursor:pointer}
 button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
-h1,h2,h3,.cz{font-family:'Cinzel','Trajan Pro',Georgia,serif}
+h1,h2,h3,.cz{font-family:'Old Standard TT','Trajan Pro',Georgia,serif}
 .glass{background:var(--hud);color:var(--hud-ink);border:1px solid var(--hud-edge);border-radius:8px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 #tl{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:12px;padding:10px 14px 11px;min-width:230px;max-width:300px}
-#pname{font-family:'Cinzel',serif;font-weight:700;font-size:17px;letter-spacing:.02em}
+#pname{font-family:'Old Standard TT',serif;font-weight:700;font-size:17px;letter-spacing:.02em}
 #prole{font-size:14px;color:var(--hud-soft);font-style:italic;margin-top:1px;line-height:1.25}
 .bar{height:7px;background:rgba(255,255,255,.12);border-radius:4px;margin:8px 0 6px;overflow:hidden}
 #hpfill{height:100%;width:100%;background:linear-gradient(90deg,#b3362a,#e0654c);transition:width .2s}
@@ -44,11 +44,11 @@ h1,h2,h3,.cz{font-family:'Cinzel','Trajan Pro',Georgia,serif}
 .hb{background:var(--hud);color:var(--hud-ink);border:1px solid var(--hud-edge);border-radius:6px;padding:4px 9px;font-size:13px}
 .hb.on{border-color:#f0cf7a;color:#ffe7a6}
 #mission{position:fixed;left:12px;bottom:calc(14px + env(safe-area-inset-bottom,0px));padding:9px 13px;max-width:320px}
-#mtitle{font-family:'Cinzel',serif;font-size:14px;color:#f0cf7a}
+#mtitle{font-family:'Old Standard TT',serif;font-size:14px;color:#f0cf7a}
 #mdist{font-size:14px;margin-top:2px;display:flex;align-items:center;gap:6px}
 #marrow{display:inline-block;color:#f0cf7a;font-size:16px;transition:transform .1s linear}
 #prompt{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);padding:7px 14px;font-size:16px;white-space:nowrap}
-#prompt kbd{display:inline-block;background:#f0cf7a;color:#1b1406;border-radius:4px;padding:0 7px;margin-right:6px;font-family:'Cinzel',serif;font-weight:700}
+#prompt kbd{display:inline-block;background:#f0cf7a;color:#1b1406;border-radius:4px;padding:0 7px;margin-right:6px;font-family:'Old Standard TT',serif;font-weight:700}
 #toasts{position:fixed;top:calc(16px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;pointer-events:none;width:min(560px,62vw)}
 .toast{padding:7px 14px;font-size:15px;text-align:center;animation:tin .25s ease-out}
 .toast.gold{border-color:#f0cf7a;color:#ffe7a6}.toast.bad{border-color:#e0654c;color:#ffc4b8}.toast.good{border-color:#7fd39a;color:#c9f3d6}
@@ -63,7 +63,7 @@ h1,h2,h3,.cz{font-family:'Cinzel','Trajan Pro',Georgia,serif}
 #hurt{position:fixed;inset:0;pointer-events:none;box-shadow:inset 0 0 160px rgba(170,20,10,0);transition:box-shadow .25s}
 .sheet{background:var(--panel);color:var(--ink);border:1px solid var(--edge);border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
 #panel{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(640px,94vw);padding:16px 20px 16px;max-height:70vh;overflow:auto}
-.ptitle{font-family:'Cinzel',serif;font-weight:700;font-size:19px;color:var(--accent)}
+.ptitle{font-family:'Old Standard TT',serif;font-weight:700;font-size:19px;color:var(--accent)}
 .psub{font-size:14px;color:var(--ink-soft);font-style:italic;margin-bottom:6px}
 #pbody{font-size:17px;line-height:1.5;margin:6px 0 12px;max-width:66ch}
 #popts{display:flex;flex-wrap:wrap;gap:8px}
@@ -76,7 +76,7 @@ h1,h2,h3,.cz{font-family:'Cinzel','Trajan Pro',Georgia,serif}
 .mcard{position:relative;width:min(880px,96vw);max-height:100%;overflow:auto;padding:20px 22px}
 #mclose{position:absolute;top:10px;right:12px;background:none;border:none;color:var(--ink-soft);font-size:20px}
 table.trade{width:100%;border-collapse:collapse;font-size:15px}
-table.trade th{text-align:left;font-family:'Cinzel',serif;font-size:13px;color:var(--ink-soft);padding:4px 6px;border-bottom:1px solid var(--edge)}
+table.trade th{text-align:left;font-family:'Old Standard TT',serif;font-size:13px;color:var(--ink-soft);padding:4px 6px;border-bottom:1px solid var(--edge)}
 table.trade td{padding:5px 6px;border-bottom:1px solid color-mix(in srgb,var(--edge) 35%,transparent)}
 table.trade td .btn{padding:3px 8px;font-size:13px}
 .cheap{color:var(--good);font-weight:700}.dear{color:var(--gold);font-weight:700}
@@ -86,36 +86,36 @@ table.trade td .btn{padding:3px 8px;font-size:13px}
 .kv{font-size:15px;line-height:1.6}
 .kv b{color:var(--accent)}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px;align-items:center}
-.sect{font-family:'Cinzel',serif;font-size:15px;color:var(--accent);margin:14px 0 2px;border-top:1px solid color-mix(in srgb,var(--edge) 45%,transparent);padding-top:10px}
+.sect{font-family:'Old Standard TT',serif;font-size:15px;color:var(--accent);margin:14px 0 2px;border-top:1px solid color-mix(in srgb,var(--edge) 45%,transparent);padding-top:10px}
 .field2 input,.field2 select{background:var(--panel-2);color:var(--ink);border:1px solid var(--edge);border-radius:6px;padding:8px 10px;font:inherit;font-size:17px}
 .field2 input{width:12ch;letter-spacing:.2em;text-align:center}
 #filmfx{position:fixed;inset:0;z-index:58;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 58%,rgba(20,12,4,.45) 100%);animation:flick .2s infinite}#filmfx canvas{width:100%;height:100%;opacity:.07;mix-blend-mode:overlay}@keyframes flick{0%{opacity:1}50%{opacity:.96}100%{opacity:.99}}
 .cbar{position:fixed;left:0;right:0;height:11vh;background:#000;z-index:60;transition:height 1.2s}.ctop{top:0}.cbot{bottom:0}
 #cine{position:fixed;inset:0;z-index:59;cursor:pointer}#cineCap{position:fixed;left:0;right:0;bottom:15vh;text-align:center;z-index:61;pointer-events:none;color:#f4ecd8;text-shadow:0 2px 12px #000,0 0 3px #000;transition:opacity 1.2s;opacity:0}
-#cineT{font-family:'Cinzel',serif;font-weight:900;font-size:clamp(26px,5vw,64px);letter-spacing:.08em}#cineS{font-family:'Alegreya',Georgia,serif;font-style:italic;font-size:clamp(16px,2.2vw,26px);margin-top:6px}
+#cineT{font-family:'Old Standard TT',serif;font-weight:900;font-size:clamp(26px,5vw,64px);letter-spacing:.08em}#cineS{font-family:'Alegreya',Georgia,serif;font-style:italic;font-size:clamp(16px,2.2vw,26px);margin-top:6px}
 #cineSkip{position:fixed;right:18px;top:calc(11vh + 10px);z-index:61;color:rgba(255,255,255,.55);font-size:13px;pointer-events:none}
 .gz{background:var(--paper);color:var(--paperInk);padding:18px 22px 20px;border-radius:4px;font-family:'Alegreya',Georgia,serif;box-shadow:inset 0 0 40px rgba(0,0,0,.08)}
-.gzm{font-family:'Cinzel',serif;font-weight:900;font-size:clamp(28px,5.4vw,46px);text-align:center;letter-spacing:.02em;line-height:1;padding-bottom:6px;border-bottom:3px double currentColor}
+.gzm{font-family:'Old Standard TT',serif;font-weight:900;font-size:clamp(28px,5.4vw,46px);text-align:center;letter-spacing:.02em;line-height:1;padding-bottom:6px;border-bottom:3px double currentColor}
 .gzd{text-align:center;font-size:13px;font-style:italic;padding:4px 0 6px;border-bottom:1px solid currentColor;margin-bottom:10px}
-.gzh{font-family:'Cinzel',serif;font-size:clamp(18px,3vw,25px);margin:4px 0 4px;line-height:1.15;text-align:center}
+.gzh{font-family:'Old Standard TT',serif;font-size:clamp(18px,3vw,25px);margin:4px 0 4px;line-height:1.15;text-align:center}
 .gzs{text-align:center;font-style:italic;font-size:14px;margin:0 0 12px}
 .gzc{column-count:2;column-gap:24px;column-rule:1px solid color-mix(in srgb,currentColor 25%,transparent)}
 @media (max-width:640px){.gzc{column-count:1}}
-.gzc h4{font-family:'Cinzel',serif;font-size:14px;margin:12px 0 4px;padding-bottom:2px;border-bottom:1px solid currentColor;break-after:avoid}
+.gzc h4{font-family:'Old Standard TT',serif;font-size:14px;margin:12px 0 4px;padding-bottom:2px;border-bottom:1px solid currentColor;break-after:avoid}
 .gzc p{margin:0 0 7px;font-size:15px;line-height:1.45}
 .tsel{background:rgba(10,14,24,.7);color:#f1ead6;border:1px solid rgba(217,181,98,.5);border-radius:6px;padding:8px 10px;font:inherit;font-size:16px}
 #bigmap{width:100%;max-width:640px;aspect-ratio:1;display:block;margin:0 auto;border-radius:8px;border:1px solid var(--edge);background:#1b2a3a}
 .screen{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
 #loading{background:#0b0f18;color:#e9dfc5;flex-direction:column;gap:14px}
-#loading .ltext{font-family:'Cinzel',serif;font-size:22px;letter-spacing:.04em}
-#loading .lsub{font-style:italic;color:#9aa5b5}#loading{background:radial-gradient(ellipse at 50% 38%,#1c2a40 0%,#0b0f18 62%),#0b0f18;padding:20px max(16px,env(safe-area-inset-left,0px))}.ldwrap{width:min(520px,100%);display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}.ldcrest{width:min(120px,28vw);height:auto;filter:drop-shadow(0 6px 22px rgba(217,178,74,.35))}.ldring{transform-origin:60px 60px;animation:ldspin 3.2s linear infinite}@keyframes ldspin{to{transform:rotate(360deg)}}.ldtitle{margin:0;font-family:Cinzel,Georgia,serif;font-weight:900;font-size:clamp(32px,7vw,54px);line-height:1;color:#f6efd9;letter-spacing:.01em;text-shadow:0 3px 20px rgba(0,0,0,.6)}.ldtitle small{display:block;font-weight:500;font-size:.3em;letter-spacing:.16em;color:#d9b562;margin-top:8px}.ldbar{width:100%;height:10px;border-radius:6px;background:rgba(255,255,255,.08);border:1px solid rgba(217,178,74,.4);overflow:hidden;margin-top:10px}.ldbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#8a6420,#d9b24a 60%,#ffe7a0);border-radius:6px}.ldrow{width:100%;display:flex;justify-content:space-between;gap:10px;align-items:baseline}.ldrow .ltext{font-size:16px;text-align:left}#ldPct{font-family:Cinzel,Georgia,serif;color:#d9b562;font-variant-numeric:tabular-nums}#ldTip{min-height:3em;margin:4px 0 0;max-width:46ch;line-height:1.5;transition:opacity .4s}.ldkings{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin-top:6px;font-family:Cinzel,Georgia,serif;font-size:12px;letter-spacing:.08em;color:#9aa5b5}.ldkings span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c);margin-right:6px;vertical-align:1px}@media (prefers-reduced-motion:reduce){.ldring{animation:none}}
+#loading .ltext{font-family:'Old Standard TT',serif;font-size:22px;letter-spacing:.04em}
+#loading .lsub{font-style:italic;color:#9aa5b5}#loading{background:radial-gradient(ellipse at 50% 38%,#1c2a40 0%,#0b0f18 62%),#0b0f18;padding:20px max(16px,env(safe-area-inset-left,0px))}.ldwrap{width:min(520px,100%);display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}.ldcrest{width:min(120px,28vw);height:auto;filter:drop-shadow(0 6px 22px rgba(217,178,74,.35))}.ldring{transform-origin:60px 60px;animation:ldspin 3.2s linear infinite}@keyframes ldspin{to{transform:rotate(360deg)}}.ldtitle{margin:0;font-family:Old Standard TT,Georgia,serif;font-weight:900;font-size:clamp(32px,7vw,54px);line-height:1;color:#f6efd9;letter-spacing:.01em;text-shadow:0 3px 20px rgba(0,0,0,.6)}.ldtitle small{display:block;font-weight:500;font-size:.3em;letter-spacing:.16em;color:#d9b562;margin-top:8px}.ldbar{width:100%;height:10px;border-radius:6px;background:rgba(255,255,255,.08);border:1px solid rgba(217,178,74,.4);overflow:hidden;margin-top:10px}.ldbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#8a6420,#d9b24a 60%,#ffe7a0);border-radius:6px}.ldrow{width:100%;display:flex;justify-content:space-between;gap:10px;align-items:baseline}.ldrow .ltext{font-size:16px;text-align:left}#ldPct{font-family:Old Standard TT,Georgia,serif;color:#d9b562;font-variant-numeric:tabular-nums}#ldTip{min-height:3em;margin:4px 0 0;max-width:46ch;line-height:1.5;transition:opacity .4s}.ldkings{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin-top:6px;font-family:Old Standard TT,Georgia,serif;font-size:12px;letter-spacing:.08em;color:#9aa5b5}.ldkings span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c);margin-right:6px;vertical-align:1px}@media (prefers-reduced-motion:reduce){.ldring{animation:none}}
 #title{align-items:flex-start;background:radial-gradient(ellipse at 30% 40%,rgba(8,12,22,.12),rgba(8,12,22,.78) 75%);justify-content:flex-start;padding:calc(20px + env(safe-area-inset-top,0px)) 5vw calc(20px + env(safe-area-inset-bottom,0px));overflow:auto}
 .tcol{width:min(560px,100%);color:#f1ead6;margin:auto 0}
-.logo{font-family:'Cinzel',serif;font-weight:900;font-size:clamp(42px,8vw,84px);line-height:.95;letter-spacing:.01em;margin:0;color:#f6efd9;text-shadow:0 3px 24px rgba(0,0,0,.6)}
+.logo{font-family:'Old Standard TT',serif;font-weight:900;font-size:clamp(42px,8vw,84px);line-height:.95;letter-spacing:.01em;margin:0;color:#f6efd9;text-shadow:0 3px 24px rgba(0,0,0,.6)}
 .logo small{display:block;font-weight:500;font-size:.26em;letter-spacing:.14em;color:#d9b562;margin-top:10px}
 .intro{font-size:18px;line-height:1.55;color:#d7dbe0;max-width:52ch;margin:14px 0 18px}
 .field{margin:12px 0}
-.field label{display:block;font-family:'Cinzel',serif;font-size:14px;color:#d9b562;margin-bottom:6px}
+.field label{display:block;font-family:'Old Standard TT',serif;font-size:14px;color:#d9b562;margin-bottom:6px}
 .field input{width:100%;max-width:320px;background:rgba(10,14,24,.7);color:#f1ead6;border:1px solid rgba(217,181,98,.5);border-radius:6px;padding:9px 12px;font:inherit;font-size:17px}
 .sw{display:flex;gap:8px;flex-wrap:wrap}
 .sw button{width:34px;height:34px;border-radius:50%;border:2px solid rgba(255,255,255,.25)}
@@ -123,10 +123,10 @@ table.trade td .btn{padding:3px 8px;font-size:13px}
 .kgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .kcard{text-align:left;background:rgba(10,14,24,.62);color:#f1ead6;border:1px solid rgba(255,255,255,.14);border-left:5px solid var(--kc);border-radius:6px;padding:9px 11px}
 .kcard.on{background:rgba(30,38,56,.85);border-color:#f0cf7a;border-left-color:var(--kc)}
-.kcard b{font-family:'Cinzel',serif;font-size:16px;display:block}
+.kcard b{font-family:'Old Standard TT',serif;font-size:16px;display:block}
 .kcard span{font-size:13.5px;color:#c4cbd4;line-height:1.35;display:block;margin-top:2px}
 .tbtns{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
-.big{font-family:'Cinzel',serif;font-weight:700;font-size:17px;padding:11px 22px;border-radius:6px;border:1px solid #d9b562;background:#d9b562;color:#16110a}
+.big{font-family:'Old Standard TT',serif;font-weight:700;font-size:17px;padding:11px 22px;border-radius:6px;border:1px solid #d9b562;background:#d9b562;color:#16110a}
 .big.alt{background:rgba(10,14,24,.6);color:#f1ead6}
 .ctl{font-size:14px;color:#aab3bf;margin-top:16px;line-height:1.6}
 #death{background:rgba(40,6,4,.55);flex-direction:column;color:#f6e6dc;text-align:center;gap:10px}
@@ -134,7 +134,7 @@ table.trade td .btn{padding:3px 8px;font-size:13px}
 #touch{position:fixed;inset:0;pointer-events:none}
 #joy{position:fixed;left:24px;bottom:calc(26px + env(safe-area-inset-bottom,0px));width:120px;height:120px;border-radius:50%;background:rgba(14,20,34,.35);border:1px solid var(--hud-edge);pointer-events:auto;touch-action:none}
 #knob{position:absolute;left:38px;top:38px;width:44px;height:44px;border-radius:50%;background:rgba(240,207,122,.55)}
-.tb{position:fixed;pointer-events:auto;width:64px;height:64px;border-radius:50%;background:rgba(14,20,34,.55);color:#f1ead6;border:1px solid var(--hud-edge);font-family:'Cinzel',serif;font-weight:700;touch-action:none}
+.tb{position:fixed;pointer-events:auto;width:64px;height:64px;border-radius:50%;background:rgba(14,20,34,.55);color:#f1ead6;border:1px solid var(--hud-edge);font-family:'Old Standard TT',serif;font-weight:700;touch-action:none}
 #tFire{right:22px;bottom:calc(110px + env(safe-area-inset-bottom,0px))}
 #tJump{right:96px;bottom:calc(40px + env(safe-area-inset-bottom,0px))}
 #tUse{right:22px;bottom:calc(36px + env(safe-area-inset-bottom,0px))}
@@ -169,7 +169,7 @@ body{letter-spacing:.005em;text-rendering:optimizeLegibility;-webkit-font-smooth
 .hb.on{border-color:#f0cf7a;color:#ffe9ad;box-shadow:0 0 0 1px var(--glow),0 8px 24px rgba(0,0,0,.38)}
 #mtitle{letter-spacing:.06em;text-transform:uppercase;font-size:12.5px}
 #prompt{border-radius:30px;padding:8px 18px 8px 9px;font-size:16px}
-#prompt kbd,.keycap{display:inline-block;min-width:26px;text-align:center;background:linear-gradient(180deg,#fbe4a3,#d9ac4c);color:#1d1408;border-radius:6px;padding:1px 7px;margin-right:9px;font-family:'Cinzel',serif;font-weight:700;box-shadow:0 2px 0 #8c6524,inset 0 1px 0 rgba(255,255,255,.6)}
+#prompt kbd,.keycap{display:inline-block;min-width:26px;text-align:center;background:linear-gradient(180deg,#fbe4a3,#d9ac4c);color:#1d1408;border-radius:6px;padding:1px 7px;margin-right:9px;font-family:'Old Standard TT',serif;font-weight:700;box-shadow:0 2px 0 #8c6524,inset 0 1px 0 rgba(255,255,255,.6)}
 .toast{border-radius:10px;border-left:3px solid var(--brass);padding:8px 16px 8px 14px;letter-spacing:.01em}
 .toast.gold{border-left-color:#f0cf7a}.toast.bad{border-left-color:#ff7a62}.toast.good{border-left-color:#7fd39a}
 #keys{opacity:.75}
@@ -238,7 +238,7 @@ body.inmenu #vig{opacity:.6}
 @keyframes ldcapf{0%{opacity:0;transform:translateY(6px)}5.33%{opacity:1;transform:none}11.17%{opacity:1}13.83%{opacity:0}100%{opacity:0}}
 @keyframes ldslide{0%{opacity:0;transform:scale(1.02) translateX(0)}3.33%{opacity:1}12.50%{opacity:1}15.83%{opacity:0;transform:scale(1.11) translateX(-1.2%)}100%{opacity:0;transform:scale(1.11) translateX(-1.2%)}}
 .ldcaps{position:absolute;inset:0;pointer-events:none;z-index:1}.ldcap{opacity:0;animation:ldcapf 48s linear infinite;position:absolute;right:max(40px,env(safe-area-inset-right,0px));top:calc(38px + env(safe-area-inset-top,0px));max-width:min(420px,60vw);text-align:right;color:#f3ead6;text-shadow:0 2px 14px rgba(0,0,0,.85)}
-.ldcap b{display:block;font-family:Cinzel,Georgia,serif;font-weight:700;font-size:clamp(18px,2.3vw,28px);letter-spacing:.14em;text-transform:uppercase;color:#f0d38c}
+.ldcap b{display:block;font-family:Old Standard TT,Georgia,serif;font-weight:700;font-size:clamp(18px,2.3vw,28px);letter-spacing:.14em;text-transform:uppercase;color:#f0d38c}
 .ldcap span{display:block;margin-top:6px;font-family:Alegreya,Georgia,serif;font-style:italic;font-size:clamp(14px,1.45vw,18px);color:#e6dcc4}
 .ldcap::after{content:"";display:block;margin:12px 0 0 auto;width:120px;height:1px;background:linear-gradient(90deg,transparent,#d9b24a)}
 .ldshade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,rgba(6,8,12,.92) 0%,rgba(6,8,12,.55) 26%,rgba(6,8,12,0) 52%),linear-gradient(180deg,rgba(6,8,12,.55) 0%,rgba(6,8,12,0) 22%),radial-gradient(ellipse 120% 90% at 50% 50%,transparent 55%,rgba(0,0,0,.5) 100%)}
@@ -248,7 +248,7 @@ body.inmenu #vig{opacity:.6}
 #loading .ldbar{height:4px;border-radius:2px;margin-top:14px;border:0;background:rgba(255,255,255,.14)}
 #loading .ldbar i{border-radius:2px;box-shadow:0 0 12px rgba(255,214,120,.7)}
 #loading .ldrow .ltext{font-size:14px;letter-spacing:.1em;text-transform:uppercase}
-#loading #ldPct{font-family:Cinzel,Georgia,serif;font-size:14px;color:#d9b562}
+#loading #ldPct{font-family:Old Standard TT,Georgia,serif;font-size:14px;color:#d9b562}
 #loading .lsub{color:#c9c0ac;min-height:2.6em;max-width:52ch}
 #loading .ldkings{justify-content:flex-start}
 @media (max-width:700px){#loading .ldwrap{padding:0 18px calc(24px + env(safe-area-inset-bottom,0px))}.ldcap{right:18px;top:calc(18px + env(safe-area-inset-top,0px))}#loading .ldkings{display:none}}
@@ -256,8 +256,8 @@ body.inmenu #vig{opacity:.6}
 
 #regcard{position:fixed;left:50%;top:19%;transform:translateX(-50%);z-index:5;pointer-events:none;text-align:center;opacity:0;color:#f6ecd4;text-shadow:0 2px 18px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.9);width:min(90vw,900px)}
 #regcard small{display:block;font-family:Alegreya,Georgia,serif;font-style:italic;font-size:15px;color:#e2cf9c;letter-spacing:.06em}
-#regcard b{display:block;font-family:Cinzel,Georgia,serif;font-weight:700;font-size:clamp(30px,5.2vw,64px);letter-spacing:.18em;text-transform:uppercase;line-height:1.1;margin:6px 0 4px;background:linear-gradient(180deg,#fff6dc,#e8c46e 70%,#b98c34);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 10px rgba(0,0,0,.7))}
-#regcard i{display:block;font-family:Cinzel,Georgia,serif;font-style:normal;font-size:clamp(12px,1.4vw,16px);letter-spacing:.32em;text-transform:uppercase;color:#d8ccb0}
+#regcard b{display:block;font-family:Old Standard TT,Georgia,serif;font-weight:700;font-size:clamp(30px,5.2vw,64px);letter-spacing:.18em;text-transform:uppercase;line-height:1.1;margin:6px 0 4px;background:linear-gradient(180deg,#fff6dc,#e8c46e 70%,#b98c34);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 10px rgba(0,0,0,.7))}
+#regcard i{display:block;font-family:Old Standard TT,Georgia,serif;font-style:normal;font-size:clamp(12px,1.4vw,16px);letter-spacing:.32em;text-transform:uppercase;color:#d8ccb0}
 #regcard i:empty{display:none}
 #regcard::before,#regcard::after{content:"";display:block;height:1px;width:0;margin:0 auto;background:linear-gradient(90deg,transparent,#d9b24a,transparent)}
 #regcard::before{margin-bottom:12px}#regcard::after{margin-top:12px}
@@ -270,7 +270,7 @@ body.inmenu #vig{opacity:.6}
 #uwfx.on{opacity:1}
 #airbar{position:fixed;left:50%;bottom:calc(178px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(240px,50vw);height:10px;border-radius:6px;background:rgba(8,20,28,.6);border:1px solid rgba(160,230,240,.6);z-index:6;pointer-events:none}
 #airbar i{display:block;height:100%;width:100%;border-radius:6px;background:linear-gradient(90deg,#3ab7d8,#bff3ff);transition:width .2s}
-#airbar span{position:absolute;left:0;right:0;top:-20px;text-align:center;font:600 12px Cinzel,Georgia,serif;letter-spacing:.14em;text-transform:uppercase;color:#cfefff;text-shadow:0 1px 4px #000}
+#airbar span{position:absolute;left:0;right:0;top:-20px;text-align:center;font:600 12px Old Standard TT,Georgia,serif;letter-spacing:.14em;text-transform:uppercase;color:#cfefff;text-shadow:0 1px 4px #000}
 </style>
 <link rel="stylesheet" href="css/online.css">
 <link rel="stylesheet" href="css/seasons.css">
@@ -278,6 +278,8 @@ body.inmenu #vig{opacity:.6}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <style>body:not(.aocFields) #title .tcol>*:not(#aocAuth):not(.logo):not(.intro):not(#aocPrep),body.aocLoading #title .tcol>*:not(#aocAuth):not(.logo):not(.intro):not(#aocPrep){display:none!important}#aocPrep{display:none!important}#aocPrep{margin:12px 0 4px;color:#e9d9a6;font-size:15px;max-width:440px}#aocPrep .pbar{height:6px;border-radius:3px;background:rgba(255,255,255,.14);overflow:hidden;margin-bottom:6px}#aocPrep .pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#c9a24a,#ffe7a0);transition:width .4s}body.aoc-home #title{display:none!important}body.aocLoading #aocPlay{pointer-events:none;opacity:.5}body.aocLoading #aocHome .aochbtns::after{content:"The realm is still being built. Enter unlocks the moment it is ready.";display:block;width:100%;margin-top:8px;color:#e9d9a6;font-style:italic}</style>
 <script>addEventListener("DOMContentLoaded",()=>{document.body.classList.add("aocLoading");const t=setInterval(()=>{const f=document.getElementById("ldFill"),pf=document.getElementById("aocPrepFill"),st=document.getElementById("ldStage"),pc=document.getElementById("ldPct"),pt=document.getElementById("aocPrepTxt");if(f&&pf)pf.style.width=f.style.width;if(pt&&st&&pc)pt.textContent="Preparing the realm: "+st.textContent.replace(/…$/,"")+" ("+pc.textContent+"). Sign in while it builds.";if(window.AOC&&AOC.state&&AOC.state!=="loading"){document.body.classList.remove("aocLoading");clearInterval(t);}},250);});</script>
+<style id="aocGothic">body{font-family:'Old Standard TT','Alegreya',Georgia,serif}.logo,.ldtitle,h1,h2,.ptitle,#cineT,.gzm,.gzh,.aoccharn,.ssntitle,#pname,.kcard b,#regcard b,.ldcap b,.cz,#mtitle,.sect,.ssnh3,.aochcard h3,.gzc h4{font-family:'UnifrakturMaguntia','Old English Text MT','Old Standard TT',Georgia,serif!important;font-weight:400!important;text-transform:none!important;letter-spacing:.01em!important}.logo{font-size:clamp(46px,8.6vw,92px)!important;line-height:1!important}.ptitle{font-size:24px!important}.sect,.ssnh3{font-size:19px!important}#pname{font-size:21px!important}#townBanner{position:fixed;left:50%;top:14%;transform:translateX(-50%);text-align:center;pointer-events:none;z-index:24;opacity:0;color:#f6efd9;text-shadow:0 2px 14px rgba(0,0,0,.85),0 0 2px #000}#townBanner b{display:block;font-family:'UnifrakturMaguntia','Old English Text MT','Old Standard TT',Georgia,serif;font-weight:400;font-size:clamp(36px,6vw,68px);line-height:1}#townBanner i{display:block;font-family:'Old Standard TT',Georgia,serif;font-size:clamp(14px,1.7vw,19px);margin-top:6px;border-top:1px solid rgba(246,239,217,.6);border-bottom:1px solid rgba(246,239,217,.6);padding:3px 10px}#townBanner span{display:block;font-family:'Old Standard TT',Georgia,serif;font-size:14px;margin-top:5px;color:#f0d27a}#townBanner.on{animation:tbIn 5.2s ease forwards}@keyframes tbIn{0%{opacity:0;transform:translate(-50%,8px)}12%{opacity:1;transform:translate(-50%,0)}78%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){#townBanner.on{animation-duration:5.2s;transform:translateX(-50%)}}</style>
+<script>try{document.fonts&&document.fonts.load("48px UnifrakturMaguntia");document.fonts&&document.fonts.load("20px 'Old Standard TT'");}catch(e){}</script>
 </head>
 <body>
 <canvas id="c" tabindex="0"></canvas><div id="vig"></div>
@@ -917,7 +919,7 @@ const _heightAt0=heightAt;
 const gIdx=(x,z)=>{const c=clamp(Math.round((x+HALF)/CS),0,SEG),r=clamp(Math.round((z+HALF)/CS),0,SEG);return r*N+c;};
 const PLATS=[];
 let SKYQY=null;
-function groundAt(x,z){let h=heightAt(x,z);if(SKYQY!==null&&SKY.g&&SKYQY>SKY.y-7){const lx=x-SKY.x,lz=z-SKY.z;if(lx*lx+lz*lz<SKY.R*SKY.R){let yy=SKY.y;for(const q of SKY.pl)if(Math.abs(lx-q.x)<q.hw&&Math.abs(lz-q.z)<q.hd&&SKYQY>SKY.y+q.y-2)yy=Math.max(yy,SKY.y+q.y);if(yy>h)h=yy;}}for(const p of PLATS){const dx=x-p.x,dz=z-p.z;if(p.circle){if(dx*dx+dz*dz<p.r*p.r&&p.y>h)h=p.y;continue;}const al=dx*p.ca+dz*p.sa,ac=-dx*p.sa+dz*p.ca;if(Math.abs(al)<p.hl&&Math.abs(ac)<p.hw&&p.y>h)h=p.y;}return h;}
+function groundAt(x,z){let h=heightAt(x,z);if(SKYQY!==null&&SKY.g&&SKYQY>SKY.y-7){const lx=x-SKY.x,lz=z-SKY.z;if(lx*lx+lz*lz<SKY.R*SKY.R){let yy=SKY.y;for(const q of SKY.pl)if(Math.abs(lx-q.x)<q.hw&&Math.abs(lz-q.z)<q.hd&&SKYQY>SKY.y+q.y-2)yy=Math.max(yy,SKY.y+q.y);if(yy>h)h=yy;}}for(const p of PLATS){if(p.lv&&(SKYQY===null||SKYQY<p.y-1.1))continue;const dx=x-p.x,dz=z-p.z;if(p.circle){if(dx*dx+dz*dz<p.r*p.r&&p.y>h)h=p.y;continue;}const al=dx*p.ca+dz*p.sa,ac=-dx*p.sa+dz*p.ca;if(Math.abs(al)<p.hl&&Math.abs(ac)<p.hw&&p.y>h)h=p.y;}return h;}
 const CG=new Map(),CGS=16;
 function addCol(x,z,r){const c={x,z,r};const x0=Math.floor((x-r)/CGS),x1=Math.floor((x+r)/CGS),z0=Math.floor((z-r)/CGS),z1=Math.floor((z+r)/CGS);for(let i=x0;i<=x1;i++)for(let j=z0;j<=z1;j++){const k=i*4096+j;let a=CG.get(k);if(!a){a=[];CG.set(k,a);}a.push(c);}return c;}
 function structNear(x,z,R){const x0=Math.floor((x-R)/CGS),x1=Math.floor((x+R)/CGS),z0=Math.floor((z-R)/CGS),z1=Math.floor((z+R)/CGS);for(let i=x0;i<=x1;i++)for(let j=z0;j<=z1;j++){const a=CG.get(i*4096+j);if(a)for(const c of a){if(c.veg||c.r<1.4)continue;if(Math.hypot(c.x-x,c.z-z)<R+c.r)return true;}}return false;}
@@ -2868,15 +2870,15 @@ function innSpot(t,p){const h0=heightAt(p.x,p.z);for(let r=8;r<=90;r+=5)for(let 
 function townCommon(t,b,wb,at,face,spots){
  if(spots.board&&['capital','city','market'].includes(t.type)){const nb=spots.board;townNPC(t,'newsboy',nb.x+2.8,nb.z+1.6,{still:true,yaw:0,yaw0:0,hat:'cap',hatCol:'#3a2a1a',coat:'#6a5a4a',title:'Newsboy '+pick(FIRST)});}
  const ki=t.k,kc=ki>=0?K[ki]:NEUTRAL;
- if(spots.inn){let p=spots.inn;if(onWay(p.x,p.z,5.6)||structNear(p.x,p.z,6)){const q=innSpot(t,p);if(q){p=q;spots.inn=q;}}house(b,wb,p.x,p.z,face(p),ki,{big:true,door:'tavern',town:t});t.inn=p;townNPC(t,'innkeeper',p.x+Math.sin(face(p))*7.4-Math.cos(face(p))*3.4,p.z+Math.cos(face(p))*7.4+Math.sin(face(p))*3.4,{yaw:face(p)});
+ if(spots.inn){let p=spots.inn;if(onWay(p.x,p.z,5.6)||structNear(p.x,p.z,6)){const q=innSpot(t,p);if(q){p=q;spots.inn=q;}}grandTavern(b,wb,p.x,p.z,face(p),ki,t);t.inn=p;townNPC(t,'innkeeper',p.x+Math.sin(face(p))*7.4-Math.cos(face(p))*3.4,p.z+Math.cos(face(p))*7.4+Math.sin(face(p))*3.4,{yaw:face(p)});
   addFlag(b,p.x+Math.sin(face(p))*6+Math.cos(face(p))*3,heightAt(p.x,p.z)+4.5,p.z+Math.cos(face(p))*6-Math.sin(face(p))*3,face(p)+PI/2,ki,4);}
  (spots.stalls||[]).forEach((p,i)=>{stall(b,p.x,p.z,face(p),i%2?kc.trim:kc.coat);if(i<2||t.type!=='capital'||i===2)townNPC(t,'merchant',p.x-Math.sin(face(p))*1.2,p.z-Math.cos(face(p))*1.2,{yaw:face(p)});});
- if(spots.board){jobBoard(b,spots.board.x,spots.board.z,face(spots.board));t.board=spots.board;}
+ if(spots.board&&!t.inn&&!villageTavern(b,wb,t,spots,face)){jobBoard(b,spots.board.x,spots.board.z,face(spots.board));t.board=spots.board;}
  if(spots.sta&&!t.remote){const p=spots.sta;const st=balloonStation(b,p.x,p.z,ki);st.town=t;STATIONS.push(st);const a=Math.atan2(p.z-t.z,p.x-t.x);townNPC(t,'balloonist',p.x-Math.cos(a)*6.2,p.z-Math.sin(a)*6.2,{yaw:face(p)+PI});}}
 function houseRing(t,b,wb,n,r0,r1,minD,used,avoid,opt){let made=0,tries=0;const face=p=>Math.atan2(t.x-p.x,t.z-p.z);
  while(made<n&&tries<n*30){tries++;const a=rng()*TAU,r=R(r0,r1);const p={x:t.x+Math.cos(a)*r,z:t.z+Math.sin(a)*r};if(avoid&&avoid(a,r,p))continue;if(used.some(u=>Math.hypot(u.x-p.x,u.z-p.z)<(u.d||minD)))continue;if(heightAt(p.x,p.z)<1.2)continue;
   used.push(p);const o=opt?opt(r):{};if(rng()<.45){o.door='house';o.town=t;}house(b,wb,p.x,p.z,face(p)+R(-.15,.15),t.k,o);made++;}}
-function buildTown(t){CURTOWN=t;try{buildTown0(t);}finally{CURTOWN=null;flushHouses();}}
+function buildTown(t){CURTOWN=t;try{buildTown0(t);const cb=new VB(),cwb=new VB();townCharacter(t,cb,cwb);if(cb.p.length){const m=new THREE.Mesh(cb.geometry(),archMat);m.castShadow=true;m.receiveShadow=true;scene.add(m);}if(cwb.p.length)scene.add(new THREE.Mesh(cwb.geometry(),roomWin));}finally{CURTOWN=null;flushHouses();}}
 function buildTown0(t){
  rng=mulberry((1847+Math.imul(t.idx+1,2654435761))>>>0);
  if(t.snowVillage)t.snowStyle=true;
@@ -3118,7 +3120,7 @@ function marketHall(b,wb,x,z,ry,ki){const st=STY[ki+1];const y=heightAt(x,z)-.2;
  const rc=st.roofType==='snow'?'#e6edf3':st.roofType==='dome'?st.roof:st.roof;b.add(GB.prism,rc,L(f,0,7.1,0,27,4.2,15.2),shadeHex(rc,.7));b.add(GB.box,shadeHex(rc,.8),L(f,0,10.9,0,4,1.8,4));b.add(GB.pyr,'#d9b24a',L(f,0,12.7,0,2.4,2,2.4));
  const cols=['#9b3a2a','#2f5f8a','#c9922e','#3f7a3a','#6a3a7a'];for(let i=0;i<5;i++){const p=new V3(-9+i*4.5,0,0).applyMatrix4(f);stall(b,p.x,p.z,ry,cols[i]);}
  for(let i=0;i<4;i++){const p=new V3(-9+i*6,0,4.2).applyMatrix4(f);addGlow(p.x,y+5.6,p.z,2.4,0xffc070,'lamp');}}
-function tavern(b,wb,t,x,z,ry,ki,name){house(b,wb,x,z,ry,ki,{big:true,tall:true,door:'tavern',town:t});const y=heightAt(x,z);const f=FR(x,y,z,ry);
+function tavern(b,wb,t,x,z,ry,ki,name){if(name&&!t.tavName){t.tavName=name;TAV_NAMES_USED[name]=1;}house(b,wb,x,z,ry,ki,{big:true,tall:true,door:'tavern',town:t});const y=heightAt(x,z);const f=FR(x,y,z,ry);
  b.add(GB.box,'#4a3624',L(f,3.6,3.6,6.6,.16,.16,2.2));b.add(GB.box,'#5a3a20',L(f,3.6,2.4,7.4,.12,1.3,1.6),'#3a2412');b.add(GB.cyl,'#d9b24a',L(f,3.65,3.05,7.4,.42,.06,.42,0,0,PI/2));
  for(let i=0;i<3;i++){const tx=-5+i*4.2;b.add(GB.box,'#7a5432',L(f,tx,.95,10.5,1.8,.12,1.2));b.add(GB.box,'#5a3a20',L(f,tx,0,10.5,.2,.95,.2));for(const sz of[-1,1])b.add(GB.box,'#6a4a2c',L(f,tx,.42,10.5+sz*1.1,1.8,.1,.4));}
  for(let i=0;i<3;i++){b.add(GB.cyl,'#7a5230',L(f,-6.2,0,6.8+i*1.1,.48,1.1,.48),'#5a3a20');}
@@ -3425,7 +3427,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 function nearestInteract(){if(P.mode!=='walk'&&P.mode!=='swim')return null;if(P.sit)return {type:'stand',label:'Stand up'};let best=null,bd=3.4;
  for(const n of NPCS){if(!n.g.visible||!n.talkable())continue;const d=Math.hypot(n.pos.x-P.pos.x,n.pos.z-P.pos.z);if(d<bd){bd=d;best={type:'npc',n,label:`Talk to ${n.title||n.name}`};}}
  if(P.inside){const R0=P.inside.room;const d=Math.hypot(R0.exit.x-P.pos.x,R0.exit.z-P.pos.z);if(d<2.8&&d<bd){bd=d;best={type:'exit',label:'Go back outside'};}
-  if(R0.spots)for(const sp of R0.spots){const d3=Math.hypot(sp.x-P.pos.x,sp.z-P.pos.z);if(d3<2.4&&d3<bd){bd=d3;best={type:'spot',sp,label:sp.label};}}
+  if(R0.spots)for(const sp of R0.spots){if(sp.y!==undefined&&Math.abs(P.pos.y-sp.y)>2)continue;const d3=Math.hypot(sp.x-P.pos.x,sp.z-P.pos.z);if(d3<2.4&&d3<bd){bd=d3;best={type:'spot',sp,label:sp.label};}}
   if(R0.throne){const d2=Math.hypot(R0.throne.x-P.pos.x,R0.throne.z-P.pos.z);if(d2<2.6&&d2<bd){bd=d2;best={type:'throne',R0,label:royal(R0.k)?'Sit on the throne':'Look at the throne'};}}}
  else{for(const c of CANNONS){const d=Math.hypot(c.x-P.pos.x,c.z-P.pos.z);if(d<2.7&&d<bd){bd=d;best={type:'cannon',c,label:'Man the cannon'};}}}
  if(!P.inside)for(const dr of DOORS){const d=Math.hypot(dr.x-P.pos.x,dr.z-P.pos.z);if(d<2.8&&d<bd){bd=d;best={type:'door',dr,label:doorLabel(dr)};}}
@@ -3486,7 +3488,7 @@ function talkBalloonist(n){const st=STATIONS.find(s=>Math.hypot(s.x-n.pos.x,s.z-
 function openBoard(t){if(t.jobDay!==Math.floor(gameTime)||!t.jobs.length)genJobs(t);const opts=[];
  const body=t.jobs.map(j=>`<b>${esc(j.title)}</b> — ${esc(j.desc)} <i>(${j.reward} gold)</i>`).join('<br>')||'The board is bare. Check back tomorrow.';
  t.jobs.forEach((j,i)=>opts.push({label:`Take: ${j.title}`,disabled:!!P.mission,fn:()=>{t.jobs.splice(i,1);setMission(Object.assign({},j));closePanel();}}));
- openPanel(`${t.name} job board`,P.mission?'Finish your current task before taking another.':'Pinned notices, some fresher than others',body,opts);}
+ openPanel(t.tavName?`${t.tavName}: quest board`:`${t.name} job board`,P.mission?'Finish your current task before taking another.':'Pinned notices, some fresher than others',body,opts);}
 const BLESS={resolve:{n:'Winter’s Resolve',d:'Wounds bite less deeply (40% less damage) for three minutes.'},stride:{n:'Forest Stride',d:'Your paws feel light: 30% faster on foot for three minutes.'},mending:{n:'Verdant Mending',d:'Your wounds close and keep closing for three minutes.'},fortune:{n:'Tide’s Fortune',d:'Merchants find you oddly persuasive: 15% better sale prices for three minutes.'}};
 function openShrine(s){const day=Math.floor(gameTime);const b=BLESS[s.bless];
  openPanel(s.name,'An old crystal, humming faintly',`The crystal floats a hand’s breadth above its pedestal, glowing like moonlight through ice. ${s.used===day?'Its light is dim. It has given what it can today.':'It seems to be waiting for you.'}<br><br><i>${b.n}: ${b.d}</i>`,
@@ -3512,7 +3514,7 @@ function openMap(){const vpS=Math.round(Math.min(innerWidth*.9,innerHeight*.74,1
  const redraw=()=>{pend=false;if(!document.body.contains(cv))return;clampV();CURV=MAPV;try{drawMap(cv,true);const ctx=cv.getContext('2d');
    for(const q of[WR.enemy,WR.ours]){if(!q)continue;const pp=w2m(q.x,q.z,cv.width);ctx.fillStyle=q===WR.enemy?'#e04a3a':'#5fd07a';ctx.beginPath();ctx.arc(pp[0],pp[1],9,0,TAU);ctx.fill();ctx.strokeStyle='#000';ctx.lineWidth=2;ctx.stroke();}
    {const bw=S*.18,m=Math.pow(10,Math.floor(Math.log10(MAPV.span*.18)));let val=m;for(const k of[1,2,5])if(m*k<=MAPV.span*.18)val=m*k;const px=val/MAPV.span*S;ctx.fillStyle='rgba(10,14,24,.7)';ctx.fillRect(S-px-28,S-34*dpr,px+20,26*dpr);ctx.fillStyle='#e9e2cc';ctx.fillRect(S-px-18,S-14*dpr,px,3*dpr);ctx.font=`${12*dpr}px sans-serif`;ctx.textAlign='center';ctx.fillText(val+' paces',S-px/2-18,S-19*dpr);}
-   if(MAPPICK){ctx.fillStyle='rgba(10,14,24,.75)';ctx.fillRect(0,0,cv.width,52*dpr);ctx.fillStyle='#ffe39a';ctx.font=`600 ${20*dpr}px Cinzel, Georgia, serif`;ctx.textAlign='center';ctx.fillText(MAPPICK.label||'Click the map to choose a spot',cv.width/2,34*dpr);}
+   if(MAPPICK){ctx.fillStyle='rgba(10,14,24,.75)';ctx.fillRect(0,0,cv.width,52*dpr);ctx.fillStyle='#ffe39a';ctx.font=`600 ${20*dpr}px Old Standard TT, Georgia, serif`;ctx.textAlign='center';ctx.fillText(MAPPICK.label||'Click the map to choose a spot',cv.width/2,34*dpr);}
   }finally{CURV=null;}};
  const req=()=>{if(!pend){pend=true;requestAnimationFrame(redraw);}};
  const toWorld=(px,py)=>{const r=cv.getBoundingClientRect();return{x:MAPV.cx+((px-r.left)/r.width-.5)*MAPV.span,z:MAPV.cz+((py-r.top)/r.height-.5)*MAPV.span};};
@@ -3540,7 +3542,7 @@ function openJournal(){const m=P.mission;const cargo=Object.keys(P.cargo).map(g=
  openModal(`<h2 class="ptitle" style="margin:0 0 10px">${esc(P.name)}’s journal</h2><div class="cols"><div class="kv">
  <div><b>Standing:</b> ${esc(roleText())}</div>${P.army>=0&&P.ruler<0?`<div><b>Merit:</b> ${P.merit}${RANKS[P.rank+1]?` (next rank at ${RANKS[P.rank+1].m})`:''}</div><div><b>Wages:</b> ${6+P.rank*6} gold each morning</div>`:''}${P.ruler>=0?'<div><b>Royal treasury:</b> 150 gold each morning</div>':''}
  <div><b>Gold:</b> ${P.gold}</div>${P.items.deed&&!P.town?'<div><b>Land deed:</b> stand on open Frontier ground and <button class="btn primary" id="jFound">Found a town here</button></div>':''}${P.town?`<div><b>Your town:</b> ${esc(P.town.name)} · ${townPop()} settlers · ${townIncome()} gold a day</div>`:''}<div><b>Weapons:</b> ${ownedWeapons().map(w=>WEAPONS[w].n+(curWeapon().id===w?' (ready)':'')).join(', ')||'none'}${P.items.grenade?` · ${P.items.grenade} grenades`:''}${P.items.sabre?' · sabre':''} · <b>Armour:</b> ${Math.round(armourCut()*100)}% damage reduction</div>${wantedLine()?`<div style="color:var(--bad)"><b>${wantedLine()}</b>. Guards will try to arrest you; you can also turn yourself in at a Royal Court.</div>`:''}${P.bank||P.loan?`<div><b>Bank:</b> ${Math.round(P.bank||0)} gold saved${P.loan?` · <b>loan:</b> ${Math.round(P.loan)} owed`:''}</div>`:''}<div><b>📷 Photos:</b> ${PHOTOS.length} · <b>📮 Postcards:</b> ${(P.postcards||[]).length} <button class="btn" id="jAlbum">Open album</button> (press I to take a photo)</div>${P.fortuna?`<div><b>🎲 Dual citizen:</b> ${K[P.home||0].name} and the Free Isle of Fortuna</div>`:''}<div><b>🏅 Olympics:</b> ${OLY.active?'<b>happening now in Castaway Island!</b>':`next in ${Math.max(0,OLY.next-Math.floor(gameTime))} days`}${(P.medals||[]).length?` · your medals: ${P.medals.map(esc).join(', ')}`:''}</div><div><b>🥾 Great Whisker Trail:</b> ${(P.trailLog||[]).length}/${GWT.shelters.length} shelters signed, ${(P.trailEnds||[]).length}/2 ends reached${P.thru?' · <b>Thru-hiker!</b>':''}</div>${P.items.tent?'<div><b>Tent:</b> <button class="btn" id="jTent">Pitch your tent here</button></div>':''}${P.fishlog?`<div><b>🎣 Fish records:</b> ${Object.entries(P.fishlog).map(([k,v])=>`${k} ${v} kg`).join(', ')}</div>`:''}<div><b>✦ Relics:</b> ${(P.relics||[]).length}/${RELICS.length} found${P.relicHunter?' · Relic Hunter':''}${P.tmap?` · <b>Treasure map:</b> near ${esc(P.tmap.where)}`:''}${P.items.glider?' · glider owned (hold Space while falling)':''}</div><div><b>🤠 Bounties:</b> ${OUTLAWS.filter(o=>o&&!o.dead).map(o=>`${esc(o.name)} (${o.bounty})`).join(', ')||'none right now'}</div><div><b>📜 History:</b> ${(P.lore||[]).length}/${LORE.length} chapters of the Great War found <button class="btn" id="jHist">Read</button></div><div><b>📖 Story:</b> ${(P.story||0)>=6?'Complete. You are Hero of the Realm.':`${STORY[P.story||0].t}: ${STORY[P.story||0].o}`} <button class="btn" id="jTrack">Track</button></div>${P.comp?`<div><b>Companion:</b> ${esc(P.comp.name)} the ${COMPT[P.comp.type].n.toLowerCase()}</div>`:''}${P.estate?`<div><b>Estate:</b> ${esc(P.estate.name)} (45 gold a day in rents)</div>`:''}<div><b>Reputation:</b> ${K.map((kk,k)=>`${kk.name} ${repName((P.rep||[0,0,0,0])[k])} (${Math.round((P.rep||[0,0,0,0])[k])})`).join(', ')}</div><div><b>Skills:</b> ${Object.keys(SKILLS).map(s=>`${SKILLS[s]} ${skillLv(s)}`).join(', ')}</div>${P.spouse?`<div><b>Family:</b> married to ${esc(P.spouse.name)}${P.heir?`; heir: ${esc(P.heir)}`:''}</div>`:''}${P.spy?`<div><b>Secret service:</b> ${spyRank().n} of ${K[P.spy.k].name}</div>`:''}<div><b>Job:</b> ${P.job?`${guildRank(JOBS[P.job].guild).n} ${JOBS[P.job].name} (${P.tasks||0} shifts today; 3 earn the daily wage)`:'None. Join a guild to work full time.'}</div><div><b>Guilds:</b> ${[P.guild?'Traders’ Guild':null,...Object.keys(P.guilds).map(g=>`${GUILDS[g].name} (${guildRank(g).n}, ${P.guilds[g].xp} xp)`)].filter(Boolean).join(', ')||'none'}</div><div><b>Cargo (${cargoCount()}/${cap()}):</b> ${cargo}</div><div><b>Tonics:</b> ${P.items.tonic}</div><div><b>House:</b> ${P.house>=0?DOORS[P.house].town.name+' (green house on the map)':'none yet. Innkeepers sell houses.'}</div><div><b>Blessings:</b> ${bl}</div><div><b>Foes defeated:</b> ${P.kills}</div></div>
- <div class="kv"><div><b>Current task:</b> ${m?`${esc(m.title)}<br><i>${esc(m.desc)}</i><br>Reward ${m.reward} gold${m.type==='skirmish'?` · ${m.prog}/${m.need} defeated`:''}`:'None. Ask an army officer or read a town job board.'}</div>
+ <div class="kv"><div><b>Current task:</b> ${m?`${esc(m.title)}<br><i>${esc(m.desc)}</i><br>Reward ${m.reward} gold${m.type==='skirmish'?` · ${m.prog}/${m.need} defeated`:''}`:'None. Ask an army officer or read the quest board in any town’s tavern.'}</div>
  <div style="margin-top:10px"><b>The crowns</b></div>${K.map((k,i)=>`<div>${k.name}: ruled by ${esc(rulerOf(i))}; ${warText(i)}. ${TOWNS.filter(t=>t.k===i).length} towns and cities. Makes ${k.produce.map(g=>GOODS[g].name.toLowerCase()).join(' and ')}; wants ${k.want.map(g=>GOODS[g].name.toLowerCase()).join(' and ')}.</div>`).join('')}</div></div>
  ${m?'<div class="tbtns"><button class="btn" id="jAb">Abandon task</button></div>':''}`);if(m)$('jAb').onclick=()=>{P.mission=null;closeModal();toast('Task abandoned.');};if($('jTrack'))$('jTrack').onclick=()=>{closeModal();trackStory();};if($('jTent'))$('jTent').onclick=()=>{closeModal();pitchTent();};if($('jAlbum'))$('jAlbum').onclick=()=>{closeModal();openAlbum();};if($('jHist'))$('jHist').onclick=()=>{closeModal();openHistory();};if($('jFound'))$('jFound').onclick=()=>{closeModal();foundTown();};}
 function openHelp(){openModal(`<h2 class="ptitle" style="margin:0 0 10px">How to play</h2><div class="cols"><div class="kv">
@@ -3658,6 +3660,317 @@ function buildHouseRoom(cx,cz){const b=new VB(),wb=new VB();const R0={cx,cz,w:12
  R0.homeTown=TOWNS[0];R0.resident=seat(R0,cx+2.4,cz-1.6,0);
  roomDress(R0,{fire:[cx-2.5,cz-6+.45,2.6],dresser:[cx+2.5,cz-5.4,0],pictures:[[cx-5.78,cz-1.5,PI/2,'#6a8a5a'],[cx+5.78,cz-3.2,-PI/2,'#7a6a9a']],herbs:true,barrels:[[cx-5.2,cz+5.2],[cx-4.2,cz+5.3]],cloth:'#7a3a2a'});
  finishRoom(b,wb,R0);ROOMS.house=R0;}
+// ================= TOWN CHARACTER, GRAND TAVERNS AND THEIR QUEST BOARDS =================
+// Every town gets a mood (shady, festive, market, harbour, quiet, garrison, farm, grand) that decides its
+// street dressing, its hanging trade signs, its welcome sign and which of six tavern interiors it has.
+// Taverns are big two-storey inns with a balcony, a painted name board, a beer garden, and inside a
+// double-height common room with a gallery upstairs. The quest board now lives in the tavern.
+// Nothing here calls the town's seeded rng, so the layout of every existing town is unchanged.
+var TAVR=[];
+var TAV_NAMES_USED={};
+var MOODS={
+ shady:{label:'A shady haunt of smugglers and cutpurses',motto:'Mind your purse',board:'#2b2420',ink:'#d8c39a',paint:['#5a1c1c','#2e2e30','#4a3a22','#38302a'],tav:2},
+ festive:{label:'A merry town that never misses a feast day',motto:'All are welcome',board:'#1f5a8a',ink:'#ffe9a8',paint:['#c8352e','#e8b02a','#2f8a4a','#2f6ab0','#b0429a'],tav:4},
+ market:{label:'A bustling market town',motto:'Fair weights, fair prices',board:'#5a3a1c',ink:'#f3dc9a',paint:['#7a3a1c','#2f5a3a','#2a4a6a','#8a6a1c'],tav:3},
+ harbour:{label:'A salt-crusted harbour town',motto:'Fair winds and full nets',board:'#24404f',ink:'#e8eef2',paint:['#2a5a7a','#7a2a22','#e8e0cc','#3a6a5a'],tav:1},
+ quiet:{label:'A quiet, well-kept town',motto:'Peace and good bread',board:'#3a4a2a',ink:'#efe6cc',paint:['#4a5a3a','#6a4a2a','#3a4a5a'],tav:0},
+ garrison:{label:'A garrison town under the drum',motto:'Stand to, stand fast',board:'#3a2a1a',ink:'#e8d9b0',paint:['#5a2a1a','#3a3a3a','#4a4a2a'],tav:0},
+ farm:{label:'A sleepy farming village',motto:'Sow well, sleep well',board:'#5a4a22',ink:'#f6ecc8',paint:['#7a5a2a','#5a6a2a','#8a3a2a'],tav:0},
+ grand:{label:'A grand royal capital',motto:'Long live the crown',board:'#1c1a2e',ink:'#f0d27a',paint:['#7a1e24','#1c3a6a','#c9a24a','#2e5a3a'],tav:3}
+};
+var TAV_STYLES=[
+ {lc:0xffb070,key:'lodge',wall:'#cdb892',floor:'#7a5a3a',wood:'#6a4426',cloth:'#5a3a22',light:2.3,glow:0xffc070,desc:'Antlers on the beams, a roaring hearth and long oak tables.'},
+ {lc:0xd8e4ff,key:'harbour',wall:'#b9c4c2',floor:'#6a5a48',wood:'#5a4a3a',cloth:'#2a4a6a',light:2.1,glow:0xffd090,desc:'Nets on the walls, a ship’s wheel for a chandelier, and the smell of salt.'},
+ {lc:0xff5a3a,key:'den',wall:'#6e5c52',floor:'#4a3a2e',wood:'#3a2a1e',cloth:'#5a1c1c',light:1.25,glow:0xff5a3a,desc:'Low red lamps, card tables and nobody asking questions.'},
+ {lc:0xfff0d0,key:'noble',wall:'#e8dcc0',floor:'#8a7058',wood:'#5a3420',cloth:'#7a1e2a',light:2.7,glow:0xffd8a0,desc:'Marble floors, brass rails and portraits in gilt frames.'},
+ {lc:0xffd890,key:'hall',wall:'#e2cfa0',floor:'#8a6440',wood:'#7a5230',cloth:'#c8352e',light:2.9,glow:0xffc878,desc:'Bunting, a fiddler’s stage and a wall of barrels.'},
+ {lc:0xffa860,key:'frost',wall:'#cfc6b8',floor:'#7a6a58',wood:'#5a4a3a',cloth:'#6a7a8a',light:2.4,glow:0xffb060,desc:'A round hearth under a copper hood, fur rugs and skis on the walls.'}
+];
+var TAV_NAMES={
+ shady:['The Rusty Shiv','The Crooked Lantern','The Rat & Cutlass','The Black Whisker','The Gutter Crown','The Smuggler’s Rest','The Bent Coin','The Cracked Cask','The Grinning Rat','The Moonless Mouse','The Fence & Flagon','The Sly Tail'],
+ festive:['The Merry Fiddle','The Dancing Wheel','The Jolly Ferret','The Golden Garland','The Tipsy Tail','The Ribbon & Reel','The Laughing Cheese','The Spinning Jig','The Happy Haybale','The Painted Drum'],
+ market:['The Gilded Rind','The Brass Thimble','The Silver Ladle','The Full Purse','The Scales & Saucer','The Copper Kettle','The Golden Wheel','The Honest Measure'],
+ harbour:['The Salted Whisker','The Anchor & Rind','The Drowned Gull','The Barnacle','The Mariner’s Crust','The Leaky Lantern','The Tide & Tankard','The Old Net'],
+ quiet:['The Sleepy Whisker','The Warm Burrow','The Oak Hollow','The Lamplighter','The Quiet Quill','The Mossy Stone','The Willow Rest'],
+ garrison:['The Drum & Musket','The Old Bayonet','The Powder Keg','The Sergeant’s Cup','The Stout Redoubt','The Bugle & Biscuit'],
+ farm:['The Hayloft','The Plough & Pail','The Turnip Cart','The Barley Mow','The Crooked Furrow','The Speckled Hen'],
+ grand:['The Crown & Cheddar','The Velvet Paw','The Royal Rind','The Gilded Crown','The Four Crowns','The Sovereign’s Table'],
+ frost:['The Frozen Flagon','The Fur & Fire','The Icicle Inn','The Snowbound Mouse','The Warm Mitten','The Northern Hearth']
+};
+function tavHash(t,salt){return hash2((t.idx|0)*131+salt*17+7,Math.round(t.x)*3+Math.round(t.z));}
+function tavSnowy(t){return !!(t.snowStyle||t.snowVillage||(t.k===0&&t.type!=='market'));}
+function moodOf(t){if(t.mood)return t.mood;const h=tavHash(t,1);let m;
+ let wet=0;for(let i=0;i<16;i++){const a=i/16*TAU;for(const f of[1.05,1.35])if(heightAt(t.x+Math.cos(a)*t.r*f,t.z+Math.sin(a)*t.r*f)<0)wet++;}
+ if(t.type==='capital')m='grand';
+ else if(wet>=4&&h<.62)m='harbour';
+ else{const pool=t.type==='village'?['farm','farm','shady','festive','quiet']:t.type==='market'?['market','market','festive','shady']:t.type==='city'?['market','festive','shady','garrison','quiet']:['shady','festive','market','quiet','garrison','farm'];m=pool[Math.floor(tavHash(t,2)*pool.length)%pool.length];}
+ t.mood=m;return m;}
+function tavVariant(t){if(t.tavV!==undefined)return t.tavV;const m=moodOf(t);let v=MOODS[m].tav;
+ if(tavSnowy(t)&&m!=='shady')v=5;else if(m==='market'&&tavHash(t,3)<.4)v=4;else if((m==='quiet'||m==='farm')&&tavHash(t,4)<.25)v=4;
+ t.tavV=v;return v;}
+function tavName(t){if(t.tavName)return t.tavName;const m=tavSnowy(t)&&moodOf(t)!=='shady'?'frost':moodOf(t);const L0=TAV_NAMES[m];let i=Math.floor(tavHash(t,5)*L0.length);
+ for(let n=0;n<L0.length;n++){const nm=L0[(i+n)%L0.length];if(!TAV_NAMES_USED[nm]){TAV_NAMES_USED[nm]=1;t.tavName=nm;return nm;}}
+ t.tavName=L0[i]+' of '+t.name;return t.tavName;}
+
+// ---------- painted signs (canvas, blackletter) ----------
+var SIGNMATS={};
+function signTex(lines,bg,ink,w,h,frame){const c=document.createElement('canvas');c.width=w||512;c.height=h||160;const x=c.getContext('2d');
+ x.fillStyle=bg;x.fillRect(0,0,c.width,c.height);
+ // wood grain
+ for(let i=0;i<24;i++){x.strokeStyle=`rgba(0,0,0,${.05+Math.random()*.07})`;x.lineWidth=1+Math.random()*2;x.beginPath();const y=Math.random()*c.height;x.moveTo(0,y);x.bezierCurveTo(c.width*.3,y+Math.random()*8-4,c.width*.7,y+Math.random()*8-4,c.width,y+Math.random()*6-3);x.stroke();}
+ const fw=Math.max(3,c.height*.045);x.strokeStyle=frame||'#c9a24a';x.lineWidth=fw;x.strokeRect(fw,fw,c.width-fw*2,c.height-fw*2);x.lineWidth=1.5;x.strokeRect(fw*2.4,fw*2.4,c.width-fw*4.8,c.height-fw*4.8);
+ x.fillStyle=ink;x.textAlign='center';x.textBaseline='middle';x.shadowColor='rgba(0,0,0,.55)';x.shadowBlur=4;x.shadowOffsetY=2;
+ const big=lines[0];let fs=Math.round(c.height*(lines.length>1?.42:.56));x.font=`${fs}px UnifrakturMaguntia, 'Old English Text MT', Georgia, serif`;
+ while(x.measureText(big).width>c.width-70&&fs>14){fs-=2;x.font=`${fs}px UnifrakturMaguntia, 'Old English Text MT', Georgia, serif`;}
+ x.fillText(big,c.width/2,lines.length>1?c.height*.4:c.height*.53);
+ if(lines[1]){x.font=`italic ${Math.round(c.height*.17)}px 'Old Standard TT', Georgia, serif`;x.fillText(lines[1],c.width/2,c.height*.76);}
+ const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;t.generateMipmaps=true;return t;}
+function signPlane(tex,w,h,x,y,z,ry,two){const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshStandardMaterial({map:tex,roughness:.85,side:two?THREE.DoubleSide:THREE.FrontSide}));m.position.set(x,y,z);m.rotation.y=ry;m.castShadow=false;m.receiveShadow=true;scene.add(m);return m;}
+// local-to-world helper for a frame (x,z,ry)
+function tavW(x,z,ry,lx,lz){return{x:x+Math.cos(ry)*lx+Math.sin(ry)*lz,z:z-Math.sin(ry)*lx+Math.cos(ry)*lz};}
+
+// ---------- trade pictograms for hanging signs ----------
+var TRADES=['tankard','loaf','boot','anvil','key','fish','scissors','book','potion','horseshoe','cheese','candle'];
+function pictogram(b,f,kind,col){const P0=(gx,gy,sx,sy,c,geo)=>b.add(geo||GB.boxc,c||col,L(f,gx,gy,.07,sx,sy,.05));
+ if(kind==='tankard'){P0(0,-.02,.34,.42);P0(.24,0,.1,.26);P0(0,.24,.38,.08,'#f2ead8');}
+ else if(kind==='loaf'){b.add(GB.sphm||GB.sph,col,L(f,0,0,.07,.42,.22,.08));for(const q of[-.14,0,.14])P0(q,.08,.03,.12,'#f2ead8');}
+ else if(kind==='boot'){P0(-.06,.06,.16,.42);P0(.08,-.17,.38,.12);}
+ else if(kind==='anvil'){P0(0,.12,.5,.1);P0(0,0,.14,.18);P0(0,-.14,.34,.1);P0(-.3,.12,.14,.06);}
+ else if(kind==='key'){b.add(GB.torus,col,L(f,-.2,0,.07,.11,.11,.11));P0(.08,0,.36,.06);P0(.22,-.06,.06,.12);}
+ else if(kind==='fish'){b.add(GB.sph,col,L(f,-.04,0,.07,.28,.12,.05));b.add(GB.cone8,col,L(f,.28,0,.07,.12,.18,.04,0,0,PI/2));}
+ else if(kind==='scissors'){b.add(GB.torus,col,L(f,-.2,.1,.07,.08,.08,.08));b.add(GB.torus,col,L(f,-.2,-.1,.07,.08,.08,.08));P0(.08,.04,.4,.04);P0(.08,-.04,.4,.04);}
+ else if(kind==='book'){P0(0,0,.46,.32);P0(0,0,.04,.34,'#f2ead8');}
+ else if(kind==='potion'){b.add(GB.sph,col,L(f,0,-.06,.07,.18,.18,.06));P0(0,.16,.08,.16);}
+ else if(kind==='horseshoe'){b.add(GB.torus,col,L(f,0,0,.07,.2,.2,.2));}
+ else if(kind==='cheese'){b.add(GB.cone8,col,L(f,0,-.06,.07,.3,.36,.06,0,0,PI));b.add(GB.sph,shadeHex(col,.7),L(f,.05,-.1,.1,.04,.04,.02));}
+ else{P0(0,-.05,.1,.36,'#f2ead8');b.add(GB.sph,'#ffcf6a',L(f,0,.2,.07,.06,.09,.05));}}
+function tradeSign(b,x,y,z,ry,bg,ink,kind,glow){const f=FR(x,y,z,ry);
+ // iron bracket out from the wall, chains, and a two-sided board
+ b.add(GB.box,'#2a2622',L(f,0,.62,-.05,.06,.06,1.25,0,0,0));b.add(GB.box,'#2a2622',L(f,0,.12,-.05,.05,.5,.05));
+ for(const s of[-.32,.32])b.add(GB.box,'#3a3632',L(f,0,.38,.62+s*.0,.02,.24,.02));
+ const g=L(f,0,0,.62,1,1,1,0,PI/2,0);b.add(GB.boxc,bg,L(g,0,0,0,.86,.62,.08),shadeHex(bg,.7));b.add(GB.boxc,shadeHex(bg,.55),L(g,0,0,0,.92,.68,.05));
+ pictogram(b,g,kind,ink);pictogram(b,L(g,0,0,0,1,1,1,0,PI,0),kind,ink);
+ if(glow)addGlow(x+Math.sin(ry)*.3,y+.95,z+Math.cos(ry)*.3,1.2,glow,'lamp');}
+
+// ---------- the grand tavern building ----------
+function grandTavern(b,wb,x,z,ry,ki,t,small){const m=moodOf(t),M=MOODS[m],v=tavVariant(t),nm=tavName(t);
+ const nD=DOORS.length;const W=small?9.6:12.6,D=small?8.6:11,H=small?7.6:8.6;
+ const f=house(b,wb,x,z,ry,ki,{big:true,W,D,H,door:'tavern',town:t});
+ if(DOORS.length>nD){const dr=DOORS[DOORS.length-1];dr.tv=v;dr.tavName=nm;}
+ if(onWay(x,z,5.6))return f;// house0 skipped this plot
+ const y0=heightAt(x,z)-.35;const fr=FR(x,y0,z,ry);const fd=D/2;const wood='#5a3a22',dark='#3a2616';
+ // a deep timber porch carrying a first-floor balcony right across the front
+ const by=.6+H/2-.15;
+ b.add(GB.box,wood,L(fr,0,by,fd+.85,W+.4,.22,1.9),dark);
+ for(const sx of[-1,-.36,.36,1]){b.add(GB.box,dark,L(fr,sx*(W/2-.1),0,fd+1.65,.26,by,.26));b.add(GB.box,dark,L(fr,sx*(W/2-.1)-.35*Math.sign(sx||1),by-.65,fd+1.65,.7,.14,.12,0,0,sx>0?.6:-.6));}
+ // the balcony parapet is a long painted board carrying the tavern's name
+ b.add(GB.box,dark,L(fr,0,by+.22,fd+1.74,W+.4,.12,.16));b.add(GB.box,dark,L(fr,0,by+1.28,fd+1.74,W+.5,.12,.22));
+ for(const sx of[-1,1])b.add(GB.box,dark,L(fr,sx*(W/2+.1),by+.22,fd+.85,.12,1.1,1.9));
+ const tex=signTex([nm,M.motto],M.board,M.ink,512,96);const wp=tavW(x,z,ry,0,fd+1.84);signPlane(tex,W-.6,1.02,wp.x,y0+by+.78,wp.z,ry);
+ // flower boxes on the parapet, and a balcony door upstairs
+ for(const sx of[-1,1]){b.add(GB.box,'#5a3a22',L(fr,sx*(W/2-2),by+1.34,fd+1.74,1.6,.24,.34));for(let q=0;q<5;q++)b.add(GB.sphs,M.paint[q%M.paint.length],L(fr,sx*(W/2-2)+(q-2)*.3,by+1.62,fd+1.74,.16));}
+ b.add(GB.box,'#3a2414',L(fr,0,by+.22,fd+.03,1.5,2.3,.08));wb.add(GB.boxc,'#000',L(fr,0,by+1.75,fd+.07,.9,.6,.03));
+ // a hanging tankard sign on an iron bracket by the door, two wall lanterns, and a stone chimney stack
+ {const p=tavW(x,z,ry,W/2-.6,fd+1.65);tradeSign(b,p.x,y0+by-1.55,p.z,ry+PI/2,M.board,M.ink,'tankard',m==='shady'?0xff4a2a:null);}
+ for(const sx of[-1.75,1.75]){b.add(GB.box,'#2a2622',L(fr,sx,3.05,fd+.12,.28,.08,.28));b.add(GB.cyl,'#2a2622',L(fr,sx,2.55,fd+.18,.16,.5,.16));const p=tavW(x,z,ry,sx,fd+.24);addGlow(p.x,y0+2.85,p.z,1.7,m==='shady'?0xff5a3a:0xffc070,'lamp');}
+ b.add(GB.box,'#8a8278',L(fr,-W/2+1.4,.6,-fd+1.2,1.4,H+4.2,1.4),'#6a6258');b.add(GB.box,'#6a6258',L(fr,-W/2+1.4,H+4.8,-fd+1.2,1.7,.25,1.7));for(const px of[-.3,.3])b.add(GB.cyl,'#a8583a',L(fr,-W/2+1.4+px,H+5.05,-fd+1.2,.14,.5,.14));
+ // a rear wing, so the tavern reads as a rambling old inn rather than a box
+ const rw=tavW(x,z,ry,-W*.18,-fd-3.4);if(!small&&!onWay(rw.x,rw.z,3.5)&&Math.abs(heightAt(rw.x,rw.z)-heightAt(x,z))<2)house(b,wb,rw.x,rw.z,ry,ki,{W:W*.62,D:5.4,H:4.6});
+ // beer garden: tables, benches, a keg stack and a cart, wherever there's room
+ const spotOK=(lx,lz,r)=>{const p=tavW(x,z,ry,lx,lz);if(onWay(p.x,p.z,r)||Math.abs(heightAt(p.x,p.z)-heightAt(x,z))>1.6||heightAt(p.x,p.z)<.6)return null;return p;};
+ for(const[lx,lz]of[[W/2+3.6,fd-1],[W/2+3.6,fd-4.4]]){const p=spotOK(lx,lz,2.2);if(!p)continue;const yy=heightAt(p.x,p.z);const g=FR(p.x,yy,p.z,ry);
+  b.add(GB.box,'#7a5432',L(g,0,.95,0,1.2,.1,2.4),'#5a3a20');for(const sx of[-1,1])for(const sz of[-1,1])b.add(GB.box,'#5a3a20',L(g,sx*.45,0,sz*1,.1,.95,.1));
+  for(const sx of[-1,1])b.add(GB.box,'#6a4a2c',L(g,sx*1.05,.45,0,.4,.08,2.2));
+  b.add(GB.cyl,'#c9b48a',L(g,.2,1.05,.5,.09,.26,.09));b.add(GB.cyl,'#c9b48a',L(g,-.2,1.05,-.4,.09,.26,.09));
+  if(m==='festive'||m==='grand'||m==='market'){b.add(GB.cyl,'#4a3424',L(g,0,0,0,.05,3,.05));b.add(GB.cone,M.paint[0],L(g,0,2.6,0,1.7,.7,1.7),shadeHex(M.paint[0],.75));}
+  addCol(p.x,p.z,1.3);}
+ {const p=spotOK(-W/2-1.6,fd-1.5,1.8);if(p){const yy=heightAt(p.x,p.z);const g=FR(p.x,yy,p.z,ry);for(let i=0;i<3;i++)b.add(GB.cylc,'#7a5230',L(g,(i-1)*.9,.42,0,.42,.95,.42,PI/2,0,0),'#5a3a20');for(let i=0;i<2;i++)b.add(GB.cylc,'#7a5230',L(g,(i-.5)*.9,1.15,0,.42,.95,.42,PI/2,0,0),'#5a3a20');b.add(GB.cylc,'#7a5230',L(g,0,1.88,0,.42,.95,.42,PI/2,0,0),'#5a3a20');addCol(p.x,p.z,1.4);}}
+ {const p=spotOK(-W/2-2.2,fd-5.5,2.2);if(p){const yy=heightAt(p.x,p.z);const g=FR(p.x,yy,p.z,ry+.5);b.add(GB.box,'#7a5432',L(g,0,.7,0,1.5,.5,2.6),'#5a3a20');for(const sx of[-1,1])for(const sz of[-.8,.8])b.add(GB.cylc,'#4a3020',L(g,sx*.85,.42,sz,.42,.1,.42,0,0,PI/2));for(let i=0;i<3;i++)b.add(GB.cyl,'#8a6a3a',L(g,(i-1)*.4,1.2,.3,.22,.4,.22));addCol(p.x,p.z,1.4);}}
+ return f;}
+
+function villageTavern(b,wb,t,spots,face){let p=spots.board;if(onWay(p.x,p.z,5)||structNear(p.x,p.z,6)){const q=innSpot(t,p);if(q)p=q;else return false;}
+ p.d=12;spots.board=p;grandTavern(b,wb,p.x,p.z,face(p),t.k,t,true);t.inn=p;return true;}
+// ---------- street character, town by town ----------
+function houseFoot(h){const hr=mulberry(((Math.round(h.x*10)*73856093)^(Math.round(h.z*10)*19349663))>>>0);const w=5+1.8*hr(),d=6+2*hr();return{w,d};}
+function moodRng(t){let a=(Math.imul((t.idx|0)+11,2246822519)^0x5bd1e995)>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let q=Math.imul(a^a>>>15,1|a);q=q+Math.imul(q^q>>>7,61|q)^q;return((q^q>>>14)>>>0)/4294967296;};}
+function freeSpot(t,R0,r1,clr,tries,q){for(let i=0;i<(tries||40);i++){const a=q()*TAU,rr0=R0+(r1-R0)*q();const x=t.x+Math.cos(a)*rr0,z=t.z+Math.sin(a)*rr0;const h=heightAt(x,z);if(h<.7)continue;if(onWay(x,z,clr)||structNear(x,z,clr+.6))continue;let ok=true;for(const[dx,dz]of[[clr,0],[-clr,0],[0,clr],[0,-clr]])if(Math.abs(heightAt(x+dx,z+dz)-h)>1.2){ok=false;break;}if(ok)return{x,z,y:h,a};}return null;}
+function townCharacter(t,b,wb){try{townCharacter0(t,b,wb);}catch(e){console.warn('town character',t.name,e);}}
+function townCharacter0(t,b,wb){const m=moodOf(t),M=MOODS[m],q=moodRng(t);const rad=t.r||40;
+ // hanging trade signs on many house fronts
+ const hs=(t.hs||[]).filter(h=>!h.big);let made=0;const cap=Math.min(12,Math.round(hs.length*.3));
+ for(const h of hs){if(made>=cap)break;if(q()>.55)continue;const side=q()<.5?-1:1;const fp=houseFoot(h);
+  const p=tavW(h.x,h.z,h.ry,side*(fp.w/2-.55),fp.d/2+.02);if(onWay(p.x,p.z,.6))continue;const yy=heightAt(h.x,h.z)-.35+3.0;
+  tradeSign(b,p.x,yy,p.z,h.ry,M.paint[Math.floor(q()*M.paint.length)],m==='shady'?'#c9b48a':'#f2e6c0',TRADES[Math.floor(q()*TRADES.length)],m==='shady'&&q()<.4?0xff4a2a:null);made++;}
+ // a welcome sign on two posts at the edge of town, facing the road in
+ {const s=freeSpot(t,rad*.78,rad*.98,2.2,60,q);if(s){const ry=Math.atan2(t.x-s.x,t.z-s.z);const f=FR(s.x,s.y,s.z,ry);
+  for(const sx of[-1.7,1.7]){b.add(GB.box,'#4a3424',L(f,sx,0,0,.22,3.4,.22));b.add(GB.cone8,'#3a2a1a',L(f,sx,3.4,0,.18,.3,.18));}b.add(GB.box,'#3a2616',L(f,0,3.0,0,3.8,.14,.2));
+  const tx=signTex([t.name,M.label],M.board,M.ink,384,104);const fw=tavW(s.x,s.z,ry,0,.13);signPlane(tx,3.3,.86,fw.x,s.y+2.35,fw.z,ry);const bw=tavW(s.x,s.z,ry,0,-.13);signPlane(tx,3.3,.86,bw.x,s.y+2.35,bw.z,ry+PI);
+  b.add(GB.box,M.board,L(f,0,1.9,0,3.5,.95,.22),shadeHex(M.board,.7));addCol(s.x,s.z,.9);}}
+ const n=t.type==='village'?5:t.type==='town'?8:12;
+ if(m==='festive'||m==='grand'){// bunting strung between house fronts, a maypole, lantern posts
+  const fr=hs.slice().sort((a,b)=>Math.hypot(a.x-t.x,a.z-t.z)-Math.hypot(b.x-t.x,b.z-t.z)).slice(0,22);let strings=0;
+  for(let i=0;i<fr.length&&strings<n+2;i++)for(let j=i+1;j<fr.length&&strings<n+2;j++){const A=fr[i],B=fr[j];const d=Math.hypot(A.x-B.x,A.z-B.z);if(d<9||d>20)continue;if(q()>.35)continue;
+   const ya=heightAt(A.x,A.z)+4.4,yb=heightAt(B.x,B.z)+4.4;const N=Math.floor(d/.7);for(let k=1;k<N;k++){const u=k/N;const x=A.x+(B.x-A.x)*u,z=A.z+(B.z-A.z)*u,y=ya+(yb-ya)*u-Math.sin(u*PI)*1.1;const ang=Math.atan2(B.x-A.x,B.z-A.z);
+    b.add(GB.cone8,M.paint[k%M.paint.length],TM(x,y-.42,z,.16,.42,.03,PI,ang+PI/2,0));}strings++;}
+  const s=freeSpot(t,rad*.08,rad*.35,3,50,q);if(s){b.add(GB.cyl,'#e8e0cc',TM(s.x,s.y,s.z,.13,7,.13));b.add(GB.sph,'#d9b24a',TM(s.x,s.y+7,s.z,.25));for(let k=0;k<8;k++){const a=k/8*TAU;for(let u=0;u<8;u++){const uu=u/8;b.add(GB.boxc,M.paint[k%M.paint.length],TM(s.x+Math.cos(a)*uu*2.6,s.y+6.8-uu*5,s.z+Math.sin(a)*uu*2.6,.06,.5,.06,0,-a,0.55));}}addCol(s.x,s.z,.6);}
+  for(let k=0;k<n;k++){const s2=freeSpot(t,rad*.15,rad*.8,1.2,30,q);if(!s2)continue;b.add(GB.cyl,'#2a2622',TM(s2.x,s2.y,s2.z,.07,3.2,.07));b.add(GB.box,'#2a2622',TM(s2.x,s2.y+3.2,s2.z,.4,.5,.4));addGlow(s2.x,s2.y+3.35,s2.z,2,0xffd080,'lamp');addCol(s2.x,s2.z,.3);
+   if(m==='grand'&&k%3===0){const s3=freeSpot(t,rad*.1,rad*.5,2.2,30,q);if(s3){b.add(GB.box,'#a39b8e',TM(s3.x,s3.y,s3.z,1.6,1.6,1.6),'#8a8278');b.add(GB.cyl,'#b8b0a2',TM(s3.x,s3.y+1.6,s3.z,.45,1.6,.45));b.add(GB.sph,'#b8b0a2',TM(s3.x,s3.y+3.5,s3.z,.42));for(const s of[-1,1])b.add(GB.sph,'#b8b0a2',TM(s3.x+s*.22,s3.y+3.85,s3.z,.15));addCol(s3.x,s3.z,1.1);}}}
+  for(let k=0;k<n;k++){const s2=freeSpot(t,rad*.2,rad*.85,1,24,q);if(!s2)continue;b.add(GB.cyl,'#7a5230',TM(s2.x,s2.y,s2.z,.42,.7,.42),'#5a3a20');for(let u=0;u<5;u++)b.add(GB.sphs,M.paint[u%M.paint.length],TM(s2.x+(q()-.5)*.5,s2.y+.8,s2.z+(q()-.5)*.5,.17));}}
+ if(m==='shady'){// clutter, wanted posters, red lanterns, a broken cart, hooded loiterers
+  for(const h of hs.slice(0,Math.min(hs.length,18))){if(q()>.5)continue;const side=q()<.5?-1:1;const f=FR(h.x,heightAt(h.x,h.z)-.35,h.z,h.ry);const lx=side*(1.6+q()*.6);
+   const fz=houseFoot(h).d/2+.04;b.add(GB.boxc,'#e6d8b0',L(f,lx,1.9+q()*.4,fz,.46,.6,.02));b.add(GB.boxc,'#2a2018',L(f,lx,2.05,fz+.012,.3,.08,.01));b.add(GB.boxc,'#4a3a2a',L(f,lx,1.85,fz+.012,.2,.2,.01));
+   if(q()<.35){const p=tavW(h.x,h.z,h.ry,-side*2.6,3.4);addGlow(p.x,heightAt(h.x,h.z)+2.6,p.z,1.6,0xff3a22,'lamp');}}
+  for(let k=0;k<n+3;k++){const s=freeSpot(t,rad*.1,rad*.9,1.1,25,q);if(!s)continue;if(q()<.5){b.add(GB.box,'#6a5034',TM(s.x,s.y,s.z,1,1,1,0,q()*3,0),'#4a3420');b.add(GB.box,'#5a4430',TM(s.x+.2,s.y+1,s.z+.1,.8,.7,.8,0,q()*3,0));}else{b.add(GB.cyl,'#5a4028',TM(s.x,s.y,s.z,.42,1.05,.42),'#3a2a1a');b.add(GB.cylc,'#4a3828',TM(s.x+.9,s.y+.4,s.z,.42,1,.42,PI/2,q()*3,0));}addCol(s.x,s.z,.7);}
+  {const s=freeSpot(t,rad*.3,rad*.85,2.4,40,q);if(s){const f=FR(s.x,s.y,s.z,q()*TAU);b.add(GB.box,'#5a4028',L(f,0,.35,0,1.6,.45,2.8,0,0,.18));b.add(GB.cylc,'#3a2a1a',L(f,.9,.45,.8,.45,.1,.45,0,0,PI/2));b.add(GB.cylc,'#3a2a1a',L(f,-.6,.05,-.9,.45,.1,.45,PI/2,0,0));addCol(s.x,s.z,1.5);}}
+  for(let k=0;k<(t.type==='village'?1:3);k++){const s=freeSpot(t,rad*.2,rad*.7,1,25,q);if(!s)continue;new NPC({kind:'citizen',k:-1,x:s.x,z:s.z,name:FIRST[Math.floor(q()*FIRST.length)]+' '+LAST[Math.floor(q()*LAST.length)],title:['A hooded loiterer','A sly-looking fence','A pickpocket, probably','A lookout'][k%4],coat:'#2a2622',trim:'#4a4038',hat:'wide',hatCol:'#1a1612',still:true,yaw:q()*TAU,yaw0:0,town:t});}}
+ if(m==='market'){for(let k=0;k<n;k++){const s=freeSpot(t,rad*.12,rad*.6,2.3,30,q);if(!s)continue;stall(b,s.x,s.z,Math.atan2(t.x-s.x,t.z-s.z),M.paint[k%M.paint.length]);addCol(s.x,s.z,1.6);}
+  for(let k=0;k<n;k++){const s=freeSpot(t,rad*.1,rad*.7,.9,20,q);if(!s)continue;for(let u=0;u<3;u++)b.add(GB.sphm||GB.sph,'#c9b48a',TM(s.x+(u-1)*.55,s.y+.3,s.z,.32,.42,.3));}}
+ if(m==='harbour'){for(let k=0;k<n;k++){const s=freeSpot(t,rad*.3,rad*1.05,1.6,30,q);if(!s)continue;const f=FR(s.x,s.y,s.z,q()*TAU);
+   if(k%3===0){for(const sx of[-1.2,1.2])b.add(GB.box,'#5a4a3a',L(f,sx,0,0,.12,2,.12));b.add(GB.box,'#5a4a3a',L(f,0,1.9,0,2.6,.1,.1));for(let u=0;u<5;u++){b.add(GB.box,'#8a8a8a',L(f,-1+u*.5,1.35,0,.12,.5,.05));}}
+   else if(k%3===1){for(let gx=-1;gx<=1;gx+=.25)b.add(GB.box,'#6a7068',L(f,gx,0,0,.02,1.8,.02));for(let gy=.2;gy<1.8;gy+=.25)b.add(GB.box,'#6a7068',L(f,0,gy,0,2,.02,.02));b.add(GB.box,'#4a3a2a',L(f,0,1.8,0,2.2,.1,.1));}
+   else{b.add(GB.torus,'#3a3632',L(f,0,.9,0,.5,.5,.5,0,0,0));b.add(GB.box,'#3a3632',L(f,0,0,0,.12,1.6,.12));b.add(GB.box,'#3a3632',L(f,0,1.45,0,.7,.12,.12));b.add(GB.cylc,'#8a7a5a',L(f,.9,.12,.4,.5,.22,.5));}
+   addCol(s.x,s.z,1.1);}}
+ if(m==='garrison'){for(let k=0;k<n;k++){const s=freeSpot(t,rad*.2,rad*.85,1.4,30,q);if(!s)continue;const f=FR(s.x,s.y,s.z,Math.atan2(t.x-s.x,t.z-s.z));
+   if(k%2===0){b.add(GB.box,'#5a4028',L(f,0,0,0,.14,2.2,.14));b.add(GB.box,'#5a4028',L(f,0,1.5,0,1.4,.14,.14));b.add(GB.cyl,'#c9b48a',L(f,0,.9,0,.32,.9,.32));b.add(GB.sph,'#c9b48a',L(f,0,2.25,0,.26));}
+   else{b.add(GB.box,'#4a3420',L(f,0,0,0,2,1.3,.14));for(let u=0;u<5;u++)b.add(GB.box,'#2a2622',L(f,-.8+u*.4,.2,.12,.05,1.6,.05,.1,0,0));}
+   addCol(s.x,s.z,.8);}
+  for(let k=0;k<3;k++){const s=freeSpot(t,rad*.1,rad*.6,1,25,q);if(s)addFlag(b,s.x,s.y+5,s.z,q()*TAU,t.k,5);}}
+ if(m==='farm'){for(let k=0;k<n+2;k++){const s=freeSpot(t,rad*.35,rad*1.05,1.6,30,q);if(!s)continue;const f=FR(s.x,s.y,s.z,q()*TAU);
+   if(k%3===0){b.add(GB.cylc,'#d9b85a',L(f,0,.6,0,.62,1.4,.62,0,0,PI/2),'#b8973a');b.add(GB.cylc,'#d9b85a',L(f,0,.6,1.35,.62,1.4,.62,0,0,PI/2),'#b8973a');}
+   else if(k%3===1){for(let u=0;u<4;u++)b.add(GB.box,'#7a5a3a',L(f,-1.5+u,0,0,.1,1,.1));for(const yy of[.4,.8])b.add(GB.box,'#8a6a46',L(f,0,yy,0,3.2,.08,.05));}
+   else{b.add(GB.box,'#5a4028',L(f,0,0,0,.1,2.2,.1));b.add(GB.box,'#5a4028',L(f,0,1.6,0,1.4,.08,.08));b.add(GB.cyl,'#8a6a3a',L(f,0,1.1,0,.28,.8,.2));b.add(GB.sph,'#d9c9a0',L(f,0,2.15,0,.25));b.add(GB.cone8,'#6a4a2a',L(f,0,2.35,0,.38,.3,.38));for(let u=0;u<3;u++)b.add(GB.sph,'#d9782a',L(f,.8+u*.4,.2,.6,.24,.2,.24));}
+   addCol(s.x,s.z,1);}}
+ if(m==='quiet'){for(let k=0;k<n;k++){const s=freeSpot(t,rad*.15,rad*.8,1.4,30,q);if(!s)continue;const f=FR(s.x,s.y,s.z,Math.atan2(t.x-s.x,t.z-s.z));
+   if(k%2===0){b.add(GB.box,'#5a4028',L(f,0,.45,0,1.8,.1,.5));b.add(GB.box,'#5a4028',L(f,0,.8,-.22,1.8,.5,.08));for(const sx of[-.8,.8])b.add(GB.box,'#2a2622',L(f,sx,0,0,.08,.45,.45));}
+   else{b.add(GB.box,'#5a6a3a',L(f,0,0,0,2.4,.9,.8),'#3a4a2a');for(let u=0;u<4;u++)b.add(GB.sphs,['#d84a4a','#f0c040','#b070d0','#ffffff'][u],L(f,-.9+u*.6,.95,0,.18));}
+   addCol(s.x,s.z,.9);}
+  for(let k=0;k<Math.ceil(n/2);k++){const s2=freeSpot(t,rad*.15,rad*.8,1.1,25,q);if(!s2)continue;b.add(GB.cyl,'#2a2622',TM(s2.x,s2.y,s2.z,.07,3,.07));b.add(GB.box,'#2a2622',TM(s2.x,s2.y+3,s2.z,.36,.46,.36));addGlow(s2.x,s2.y+3.15,s2.z,1.8,0xffd080,'lamp');addCol(s2.x,s2.z,.3);}}}
+
+// ---------- tavern interiors: six styles, two floors ----------
+var TAV_GY=4.8;
+function buildTavernRooms(){for(let v=0;v<TAV_STYLES.length;v++){try{buildTavRoom(v,ROOMX,8700+v*160);}catch(e){console.warn('tavern room',v,e);}}}
+function buildTavRoom(v,cx,cz){const S=TAV_STYLES[v];const b=new VB(),wb=new VB();const w=28,d=22,h=9.8,GY=TAV_GY;
+ const R0={cx,cz,w,d,h,wall:S.wall,floor:S.floor,light:S.light,cam:6.5,tv:v,noWin:true,
+  name:dr=>dr.tavName||`${dr.town.name} inn`,
+  title:dr=>`${dr.tavName||'The inn'}, ${dr.town.name}. ${S.desc} Quests are pinned on the board by the door; rooms and games are up the stairs.`};
+ roomShell(b,wb,R0);R0.spots=[];
+ const dk=shadeHex(S.wood,.6),wd=S.wood;
+ roomDress(R0,{fire:null,pictures:[[cx+w/2-.22,cz+3,-PI/2,'#7a5a3a'],[cx-w/2+.22,cz+7,PI/2,'#4a6a8a']],herbs:v!==3,barrels:[[cx-w/2+1,cz+d/2-1.2],[cx-w/2+2,cz+d/2-1.1],[cx-w/2+1.1,cz+d/2-2.2]],cloth:S.cloth,wood:wd,floor:S.floor,rug:v===3?null:[cx,cz+2.5,7,5]});
+ htxInit();const TX={};for(const k in HTXM)TX[k]=new VB();const tw=(V,col,M,x,y,z,ts)=>tbx(V,col,M,x,y,z,ts||1);
+ {const iw=w/2-.27,id=d/2-.27;const walls=[[cx,cz-id,0,w-.6],[cx,cz+id,PI,w-.6],[cx-iw,cz,PI/2,d-.6],[cx+iw,cz,-PI/2,d-.6]];
+  for(const[x,z,ry,span]of walls){const f=TM(x,0,z,1,1,1,0,ry,0);
+   if(v===0){for(let y=.25,k=0;y<h;y+=.5,k++)b.add(GB.cylc,k%2?'#7a5634':'#6a4a2c',L(f,0,y,.06,.25,span,.25,0,0,PI/2));}
+   else if(v===1){for(let q=-span/2+.2;q<span/2;q+=.42)tw(TX.wood,(Math.round(q*7)%3)?'#4f6a7a':'#5a7686',L(f,q,0,.04,.4,GY-.2,.06),.4,GY-.2,.06);tw(TX.plaster,'#efe9dc',L(f,0,GY-.2,.03,span,h-GY+.2,.04),span,h-GY+.2,.04,2.4);b.add(GB.cylc,'#c9b48a',L(f,0,GY-.25,.1,.07,span,.07,0,0,PI/2));}
+   else if(v===2){for(let q=-span/2+.2;q<span/2;q+=.38)tw(TX.wood,(Math.round(q*11)%3)?'#3a2b22':'#2e221b',L(f,q,0,.04,.36,h,.06),.36,h,.06);}
+   else if(v===3){tw(TX.wood,'#f2ece0',L(f,0,0,.04,span,1.2,.07),span,1.2,.07);tw(TX.plaster,'#2e4a3a',L(f,0,1.2,.03,span,h-1.2,.05),span,h-1.2,.05,2.4);
+    for(let q=-span/2+1.4;q<span/2-1;q+=2.8){b.add(GB.box,'#c9a24a',L(f,q,1.6,.07,2.2,.06,.03));b.add(GB.box,'#c9a24a',L(f,q,GY-.6,.07,2.2,.06,.03));for(const sx of[-1.1,1.1])b.add(GB.box,'#c9a24a',L(f,q+sx,1.6,.07,.06,GY-2.14,.03));}
+    b.add(GB.box,'#c9a24a',L(f,0,1.2,.08,span,.08,.05));}
+   else if(v===4){tw(TX.plaster,'#f6efe0',L(f,0,0,.03,span,h,.05),span,h,.05,2.4);for(let q=-span/2+.4;q<span/2;q+=.8){b.add(GB.boxc,['#c8352e','#2f8a4a','#2f6ab0','#e8b02a'][Math.abs(Math.round(q/.8))%4],L(f,q,GY+1.2,.07,.42,.42,.02,0,0,PI/4));}tw(TX.wood,'#8a6440',L(f,0,0,.06,span,1.1,.06),span,1.1,.06);}
+   else{for(let q=-span/2+.2;q<span/2;q+=.4)tw(TX.wood,(Math.round(q*9)%2)?'#c2b092':'#b4a284',L(f,q,0,.04,.38,h,.06),.38,h,.06);b.add(GB.box,'#3a5a7a',L(f,0,1.3,.08,span,.22,.04));b.add(GB.box,'#3a5a7a',L(f,0,GY+1.4,.08,span,.22,.04));}}}
+ if(v===3){for(let i=-13;i<14;i++)for(let j=-10;j<11;j++)b.add(GB.box,(i+j)&1?'#2a2622':'#ece6da',TM(cx+i+.5,.055,cz+j+.5,.98,.02,.98));}
+ // ---- the gallery: a U of floorboards on heavy joists, carried on posts, with railings
+ const gal=[{x:cx,z:cz-d/2+2.5,hl:w/2,hw:2.5},{x:cx-w/2+2.5,z:cz-2,hl:2.5,hw:(d-4)/2},{x:cx+w/2-2.5,z:cz-d/2/2-.5,hl:2.5,hw:(d/2-1)/2}];
+ for(const g of gal){tw(TX.wood,wd,TM(g.x,GY-.35,g.z,g.hl*2,.35,g.hw*2),g.hl*2,.35,g.hw*2);for(let j=-g.hl+.6;j<g.hl;j+=1.2)b.add(GB.box,dk,TM(g.x+j,GY-.75,g.z,.22,.4,g.hw*2));
+  PLATS.push({x:g.x,z:g.z,ca:1,sa:0,hl:g.hl,hw:g.hw,y:GY,lv:true});}
+ const rail=(x0,z0,x1,z1)=>{const L0=Math.hypot(x1-x0,z1-z0),a=Math.atan2(x1-x0,z1-z0),N=Math.max(1,Math.round(L0/.32));
+  b.add(GB.box,dk,TM((x0+x1)/2,GY+1.0,(z0+z1)/2,.12,.1,L0,0,a,0));b.add(GB.box,dk,TM((x0+x1)/2,GY+.1,(z0+z1)/2,.1,.1,L0,0,a,0));
+  for(let i=0;i<=N;i++){const u=i/N;b.add(GB.cyl6,wd,TM(x0+(x1-x0)*u,GY,z0+(z1-z0)*u,.035,1,.035));}};
+ const gx0=cx-w/2+5,gx1=cx+w/2-5,gz0=cz-d/2+5;
+ rail(gx0,gz0,gx1,gz0);rail(gx0,gz0,gx0,cz+d/2-4);rail(gx0,cz+d/2-4,cx-w/2+.2,cz+d/2-4);rail(gx1,gz0,gx1,cz-1);
+ for(const[px,pz]of[[gx0,gz0],[gx1,gz0],[gx0,cz+2],[gx0,cz+d/2-4],[cx-2,gz0],[cx+3,gz0],[gx1,cz-1]]){b.add(GB.box,dk,TM(px,0,pz,.4,GY,.4));b.add(GB.box,dk,TM(px,GY-.95,pz,.9,.2,.9));addCol(px,pz,.35);}
+ // ---- the staircase up the right-hand wall, one step platform per tread
+ const sx=cx+w/2-1.25,N=14,rise=GY/N,run=10/N;
+ for(let i=0;i<N;i++){const zc=cz+9-(i+.5)*run,yy=(i+1)*rise;tw(TX.wood,wd,TM(sx,yy-.12,zc,2,.12,run+.02),2,.12,run+.02);tw(TX.wood,dk,TM(sx,0,zc,2,yy-.12,run),2,yy-.12,run);
+  PLATS.push({x:sx,z:zc,ca:1,sa:0,hl:1,hw:run/2,y:yy,lv:true});}
+ for(let i=0;i<=N;i+=2){const zc=cz+9-i*run,yy=i*rise;b.add(GB.cyl6,dk,TM(sx-1.02,yy,zc,.05,1.05,.05));}
+ b.add(GB.box,dk,TM(sx-1.02,GY/2+1.05,cz+4,.1,.1,Math.hypot(10,GY),-Math.atan2(GY,10),0,0));
+ // ---- the bar along the back wall, under the gallery, with taps, bottles and the innkeeper
+ const bz=cz-d/2+4.1;tw(TX.wood,wd,TM(cx-1,0,bz,11,1.25,1.1),11,1.25,1.1);b.add(GB.box,shadeHex(wd,1.25),TM(cx-1,1.25,bz,11.4,.12,1.4));
+ if(v===3)b.add(GB.cylc,'#c9a24a',TM(cx-1,.25,bz+.7,.05,11,.05,0,0,PI/2));
+ for(let i=0;i<5;i++){b.add(GB.cyl,'#c9a24a',TM(cx-4+i*1.5,1.37,bz-.2,.05,.45,.05));b.add(GB.box,'#c9a24a',TM(cx-4+i*1.5,1.77,bz-.05,.06,.06,.3));}
+ for(let i=0;i<11;i++)addCol(cx-6+i,bz,.6);
+ for(const yy of[1.5,2.4,3.3]){b.add(GB.box,dk,TM(cx-1,yy,cz-d/2+.5,11,.1,.6));for(let i=0;i<16;i++)b.add(GB.cyl,['#3a6a3a','#6a2a2a','#2a3a6a','#8a6a2a','#e8e0d0'][(i+v)%5],TM(cx-6.2+i*.7,yy+.1,cz-d/2+.5,.11,.4+(i%3)*.08,.11));}
+ for(let i=0;i<3;i++){b.add(GB.cylc,'#7a5230',TM(cx+5.6,.55+i*1.02,cz-d/2+.9,.5,1.1,.5,PI/2,0,0),'#5a3a20');}
+ const kp=new NPC({kind:'innkeeper',k:-1,x:cx-1,z:bz-1.1,name:mouseName(),coat:v===2?'#3a2a22':'#6b5a43',trim:'#efe6d2',hat:'none',apron:true,still:true,yaw:0,yaw0:0});kp.town=TOWNS[0];R0.keeper=kp;R0.homeTown=TOWNS[0];
+ // ---- the quest board by the door: a big cork board crowded with notices
+ const qx=cx-5.5,qz=cz+d/2-.32;{b.add(GB.box,dk,TM(qx,1.0,qz,3.6,2.5,.12));b.add(GB.box,'#a8865a',TM(qx,1.15,qz-.04,3.3,2.2,.1));
+  for(let i=0;i<14;i++){const px=qx-1.4+(i%5)*.7+(Math.sin(i*7.1)*.1),py=1.45+Math.floor(i/5)*.65+Math.cos(i*3.3)*.08;b.add(GB.boxc,i%4===0?'#e8c890':'#efe6cc',TM(px,py,qz-.1,.5,.58,.01,0,0,Math.sin(i*2.3)*.12));b.add(GB.sph,'#a8282a',TM(px,py+.24,qz-.11,.035));}
+  const tx=signTex(['Quest Board','Bounties · Errands · Work'],'#2a1c12','#f0d27a',384,104);signPlane(tx,2.4,.62,qx,3.95,qz-.08,PI);
+  b.add(GB.box,'#2a2622',TM(qx-1.9,3.4,qz-.3,.25,.06,.4));addGlow(qx-1.9,3.6,qz-.45,1.4,S.glow,'lamp');}
+ R0.spots.push({x:qx,z:qz-1.2,y:0,type:'qboard',label:'Read the quest board'});
+ // ---- the double-height hall: tables and benches with drinkers, and a big chandelier
+ const tables=[[cx-3,cz-1.2],[cx+2.4,cz-1.2],[cx-3,cz+3.4],[cx+2.4,cz+3.4]];
+ tables.forEach((p,i)=>{if(v===1){b.add(GB.cyl,'#7a5230',TM(p[0],0,p[1],.7,1.02,.7),'#5a3a20');b.add(GB.cyl,'#8a6438',TM(p[0],1.02,p[1],.85,.08,.85));addCol(p[0],p[1],.9);for(const a of[0,PI])b.add(GB.cyl,'#6a4a2c',TM(p[0]+Math.sin(a)*1.25,0,p[1]+Math.cos(a)*1.25,.3,.45,.3));if(i%2===0)seat(R0,p[0],p[1]-1.25,0);}
+  else{table(b,p[0],p[1],v===4?3.4:2.4,1.3);bench(b,p[0],p[1]-1.1,v===4?3.2:2.2);bench(b,p[0],p[1]+1.1,v===4?3.2:2.2);if(i!==1)seat(R0,p[0]+(i%2?.5:-.5),p[1]-1.1,0);if(i===2)seat(R0,p[0],p[1]+1.1,PI);}
+  b.add(GB.cyl,'#c9b48a',TM(p[0]-.4,1.08,p[1],.11,.28,.11));candle(b,p[0]+.5,1.08,p[1]);});
+ if(v===1){b.add(GB.cyl,'#2a2622',TM(cx,h-3.2,cz+1.2,.05,3.2,.05));b.add(GB.torus,'#6a4a2c',TM(cx,h-3.2,cz+1.2,1.6,1.6,1.6,PI/2,0,0));for(let i=0;i<8;i++){const a=i/8*TAU;b.add(GB.box,'#6a4a2c',TM(cx+Math.cos(a)*.95,h-3.2,cz+1.2+Math.sin(a)*.95,.1,.1,1.9,0,-a+PI/2,0));candle(b,cx+Math.cos(a)*1.9,h-3.2,cz+1.2+Math.sin(a)*1.9);}}
+ else chandelier(b,cx,h-3.2,cz+1.2,v===3?2.2:1.8);
+ // ---- style-specific dressing
+ if(v===0){// hunting lodge: antlers and mounted heads, crossed bows, a bear rug
+  for(let i=0;i<4;i++){const z=cz-4+i*4,x=cx+w/2-.3;b.add(GB.box,dk,TM(x,6.6,z,.1,.9,.7));b.add(GB.sph,'#7a5a3a',TM(x-.35,6.95,z,.32,.3,.28));for(const s of[-1,1])for(let k=0;k<3;k++)b.add(GB.cyl6,'#e8dcc0',TM(x-.3,7.1+k*.18,z+s*(.2+k*.15),.04,.45,.04,s*.6,0,0));}
+  b.add(GB.box,'#4a3020',TM(cx,.05,cz+6,3.2,.04,2.2));b.add(GB.sph,'#4a3020',TM(cx,.15,cz+7.3,.45,.3,.4));}
+ if(v===1){// harbour: nets, an anchor, rope coils, a ship model on the bar, portholes
+  for(const s of[-1,1]){const x=cx+s*(w/2-.25);for(let gx=-2;gx<=2;gx+=.3)b.add(GB.box,'#6a7068',TM(x,2.2,cz+5+gx,.02,2.2,.02));for(let gy=2.2;gy<4.4;gy+=.3)b.add(GB.box,'#6a7068',TM(x,gy,cz+5,.02,.02,4));}
+  b.add(GB.torus,'#3a3632',TM(cx-w/2+.4,3.2,cz-1,.6,.6,.6,0,PI/2,0));b.add(GB.box,'#3a3632',TM(cx-w/2+.4,1.6,cz-1,.12,2,.12));
+  b.add(GB.box,'#7a5230',TM(cx-3,1.37,bz,1.6,.25,.4));b.add(GB.cyl,'#5a4028',TM(cx-3,1.6,bz,.04,1.1,.04));b.add(GB.boxc,'#efe6cc',TM(cx-3,2.1,bz,.9,.6,.02));
+  for(let i=0;i<4;i++)b.add(GB.cylc,'#8a7a5a',TM(cx+w/2-1.2,.12,cz-3+i*.01,.5,.24,.5));}
+ if(v===2){// the den: red lamps, card and dice tables, curtained booths, contraband
+  for(let i=0;i<6;i++){const x=cx-10+i*4;addGlow(x,3.6,cz+d/2-1.6,2.2,0xff3a22,'lamp');}
+  for(const s of[-1,1]){b.add(GB.box,'#5a1c1c',TM(cx+s*6.5,0,cz+7.5,.1,3.6,3),'#3a1010');}
+  for(let i=0;i<6;i++){b.add(GB.box,'#5a4430',TM(cx+w/2-2.5+(i%2)*.9,Math.floor(i/2)*.9,cz+d/2-3.2,.85,.85,.85),'#3a2a1a');}
+  b.add(GB.box,'#2a3a2a',TM(cx+w/2-2.4,2.7,cz+d/2-3.2,2.2,.05,1.2));
+  for(let i=0;i<5;i++)b.add(GB.boxc,'#e6d8b0',TM(cx-w/2+.25,2.2+Math.floor(i/3)*.8,cz-5+(i%3)*.8,.02,.6,.46));
+  table(b,cx+6,cz+6.5,1.8,1.8);R0.spots.push({x:cx+6,z:cz+5.2,y:0,type:'cards',label:'Sit in on a game of cards'});seat(R0,cx+6,cz+7.8,PI);
+  table(b,cx-6,cz+6.5,1.8,1.8);R0.spots.push({x:cx-6,z:cz+5.2,y:0,type:'dice',label:'Roll dice with the regulars'});seat(R0,cx-6,cz+7.8,PI);}
+ if(v===3){// noble alehouse: checkered marble, gilt portraits, velvet booths, a harpsichord
+  for(let i=0;i<5;i++){const z=cz-6+i*3;b.add(GB.box,'#c9a24a',TM(cx+w/2-.24,2.2,z,.06,1.6,1.2));b.add(GB.boxc,['#6a4a3a','#3a4a6a','#5a3a5a','#4a5a3a','#7a5a3a'][i],TM(cx+w/2-.3,3,z,.02,1.3,.95));}
+  for(let i=0;i<3;i++){const z=cz+1+i*3.2;b.add(GB.box,'#7a1e2a',TM(cx-w/2+1.3,0,z,1.6,1.4,.4),'#5a1018');b.add(GB.box,'#7a1e2a',TM(cx-w/2+1.3,0,z,1.6,.5,1.8),'#5a1018');}
+  b.add(GB.box,'#3a2414',TM(cx+6,0,cz+7.6,2.4,1.05,1),'#2a1a0e');b.add(GB.box,'#efe6cc',TM(cx+6,1.05,cz+7.3,2.2,.06,.35));for(let i=0;i<12;i++)b.add(GB.box,'#1a1612',TM(cx+5+i*.17,1.1,cz+7.25,.05,.03,.2));addCol(cx+6,cz+7.6,1.2);
+  for(const s of[-1,1]){b.add(GB.cyl,'#c9a24a',TM(cx+s*8,0,cz-2,.06,2.2,.06));for(let k=0;k<3;k++)candle(b,cx+s*8+(k-1)*.3,2.2,cz-2);}}
+ if(v===4){// beer hall: a fiddler's stage, bunting across the hall, a wall of barrels
+  b.add(GB.box,wd,TM(cx+6.5,0,cz+7.5,5,.6,3.6),dk);PLATS.push({x:cx+6.5,z:cz+7.5,ca:1,sa:0,hl:2.5,hw:1.8,y:.6});
+  new NPC({kind:'citizen',k:-1,x:cx+6.5,z:cz+7.8,name:mouseName(),title:'The fiddler',coat:'#2f6ab0',trim:'#ffe9a8',hat:'tricorn',hatCol:'#1d1712',still:true,yaw:PI,yaw0:PI});
+  const cols=['#c8352e','#e8b02a','#2f8a4a','#2f6ab0','#b0429a'];
+  for(let r=0;r<3;r++){const z=cz-3+r*4;for(let k=1;k<28;k++){const u=k/28,x=cx-w/2+5+u*(w-10),y=h-2.6-Math.sin(u*PI)*1.2;b.add(GB.cone8,cols[k%5],TM(x,y-.42,z,.18,.45,.03,PI,PI/2,0));}}
+  for(let i=0;i<4;i++)for(let j=0;j<3;j++)b.add(GB.cylc,'#7a5230',TM(cx-w/2+.7,.5+j*1.02,cz-1+i*1.05,.5,1.1,.5,0,0,PI/2),'#5a3a20');}
+ if(v===5){// frost inn: round central hearth with a copper hood, fur rugs, skis on the walls
+  b.add(GB.cyl,'#8a8278',TM(cx,0,cz+1.2,1.8,.55,1.8),'#5a544c');addFire(b,cx,.55,cz+1.2);addCol(cx,cz+1.2,2);
+  b.add(GB.cone,'#b8733a',TM(cx,4.4,cz+1.2,2.2,1.4,2.2),'#8a5428');b.add(GB.cyl,'#b8733a',TM(cx,5.8,cz+1.2,.5,h-5.8,.5));addGlow(cx,1.2,cz+1.2,4,0xff9a40,'candle');
+  for(const[x,z,c]of[[cx-6,cz+5,'#e8e4dc'],[cx+5.5,cz-2,'#8a8278']])b.add(GB.box,c,TM(x,.05,z,2.6,.04,1.8));
+  for(let i=0;i<4;i++){b.add(GB.box,'#8a5a3a',TM(cx+w/2-.24,2.2,cz-6+i*.5,.05,2.6,.12));b.add(GB.box,'#8a5a3a',TM(cx+w/2-.24,2.2,cz+6+i*.5,.05,2.6,.12));}
+  for(let i=0;i<2;i++)b.add(GB.torus,'#6a4a2c',TM(cx-w/2+.3,3,cz-6+i*1.2,.4,.55,.4,0,PI/2,0));}
+ if(v!==5){// a great stone hearth on the left wall, under the gallery, its breast running up to the roof
+  const hx=cx-w/2+.2,hz=cz+1;b.add(GB.box,'#8a8278',TM(hx+.6,0,hz,1.2,3.4,4),'#5a544c');b.add(GB.box,'#141010',TM(hx+1.17,.15,hz,.1,1.8,2.2));b.add(GB.box,dk,TM(hx+.8,3.3,hz,1.6,.26,4.4));b.add(GB.box,'#a39b8e',TM(hx+.45,3.56,hz,.9,h-3.56,2.4),'#7a7268');
+  addFire(b,hx+1.9,0,hz);addCol(hx+.7,hz,1.9);for(let i=0;i<5;i++)b.add(GB.cyl,['#c9a24a','#7a3a2a','#3a5a7a','#e8e0d0','#5a7a3a'][i],TM(hx+.9,3.56,hz-1.4+i*.7,.09,.25,.09));}
+ // ---- upstairs: guest rooms along the back gallery, a games corner on the left gallery
+ for(let i=0;i<4;i++){const x=cx-9+i*6;b.add(GB.box,dk,TM(x-2.9,GY,cz-d/2+2.5,.12,h-GY,5));
+  b.add(GB.box,'#6a4a2c',TM(x,GY,cz-d/2+1.3,2,.55,2.2),dk);b.add(GB.box,'#efe6cc',TM(x,GY+.55,cz-d/2+1.2,1.8,.18,2));b.add(GB.box,S.cloth,TM(x,GY+.6,cz-d/2+1.7,1.85,.16,1.2));b.add(GB.box,'#efe6cc',TM(x,GY+.7,cz-d/2+.55,.9,.18,.4));b.add(GB.box,dk,TM(x,GY,cz-d/2+.25,2.1,1.5,.12));
+  b.add(GB.box,'#7a5230',TM(x+1.6,GY,cz-d/2+.6,.7,.6,.5),dk);candle(b,x+1.6,GY+.6,cz-d/2+.6);
+  R0.spots.push({x,z:cz-d/2+3.4,y:GY,type:'tavbed',label:'Rent this room and sleep (5 gold)'});}
+ {const tx=cx-w/2+2.6;table(b,tx,cz-1,1.8,1.8);b.add(GB.box,'#7a5432',TM(tx,GY+1.02,cz-1,1.8,.12,1.8),'#6a4426');for(const sx2 of[-1,1])for(const sz of[-1,1])b.add(GB.box,'#5a3a20',TM(tx+sx2*.75,GY,cz-1+sz*.75,.12,1.02,.12));
+  b.add(GB.box,'#2a4a2a',TM(tx,GY+1.08,cz-1,1.4,.02,1.4));candle(b,tx+.6,GY+1.08,cz-1+.6);
+  R0.spots.push({x:tx,z:cz+.4,y:GY,type:'cards',label:'Join the card game upstairs'});
+  b.add(GB.box,'#7a5432',TM(tx,GY+1.02,cz+5,1.6,.12,1.6),'#6a4426');for(const sx2 of[-1,1])for(const sz of[-1,1])b.add(GB.box,'#5a3a20',TM(tx+sx2*.65,GY,cz+5+sz*.65,.12,1.02,.12));for(let k=0;k<2;k++)b.add(GB.box,'#efe6cc',TM(tx-.2+k*.4,GY+1.14,cz+5,.18,.18,.18,0,k,0));
+  R0.spots.push({x:tx,z:cz+6.3,y:GY,type:'dice',label:'Roll dice upstairs'});}
+ // a lantern at the head of the stairs and on the gallery posts
+ addGlow(sx,GY+2.4,cz-1.6,1.6,S.glow,'lamp');addGlow(gx0,GY+1.6,gz0,1.4,S.glow,'lamp');addGlow(gx1,GY+1.6,gz0,1.4,S.glow,'lamp');
+ for(const k in TX){if(!TX[k].p.length)continue;const m=new THREE.Mesh(TX[k].geometry(),HTXM[k]);m.castShadow=true;m.receiveShadow=true;scene.add(m);}
+ finishRoom(b,wb,R0);TAVR[v]=R0;}
+
+// ---------- hooks into the game ----------
+function tavFill(dr){if(dr&&dr.room==='tavern'&&dr.town){if(dr.tv==null)dr.tv=tavVariant(dr.town);if(!dr.tavName)dr.tavName=tavName(dr.town);}}
+var _tavEnterRoom=enterRoom,TAV_LC0=null;enterRoom=function(dr){tavFill(dr);if(TAV_LC0===null)TAV_LC0=roomL.color.getHex();const tv=dr&&dr.room==='tavern'&&dr.tv!=null&&TAVR[dr.tv]?dr.tv:-1;if(tv>=0)ROOMS.tavern=TAVR[tv];const r=_tavEnterRoom(dr);setTimeout(()=>{roomL.color.setHex(tv>=0?TAV_STYLES[tv].lc:TAV_LC0);},300);return r;};
+var _tavDoorLabel=doorLabel;doorLabel=function(dr){tavFill(dr);if(dr&&dr.room==='tavern'&&dr.tavName)return `Enter ${dr.tavName}`;return _tavDoorLabel(dr);};
+var _tavUseSpot=useSpot;useSpot=function(sp){if(sp.type==='qboard'){const t=P.inside&&P.inside.door&&P.inside.door.town;if(t)openBoard(t);return;}
+ if(sp.type==='tavbed'){if(P.gold<5){toast('The innkeeper wants 5 gold for a room.');return;}P.gold-=5;fade(()=>{P.hp=100;const day=Math.floor(gameTime);let nt=day+7/24;if(nt<=gameTime)nt+=1;gameTime=nt;toast('You sleep soundly upstairs and wake at dawn to the smell of toasted cheese. (−5 gold)','good');save();});return;}
+ return _tavUseSpot(sp);};
+// a newspaper-style banner when you walk into a town
+var TOWNBAN={last:null,el:null,t:0};
+setInterval(()=>{try{if(typeof state==='undefined'||state!=='play'||!P||P.inside)return;let cur=null;for(const t of TOWNS){if(Math.hypot(t.x-P.pos.x,t.z-P.pos.z)<t.r*.9){cur=t;break;}}
+ if(cur===TOWNBAN.last)return;TOWNBAN.last=cur;if(!cur)return;let el=TOWNBAN.el;if(!el){el=document.createElement('div');el.id='townBanner';document.body.appendChild(el);TOWNBAN.el=el;}
+ const M=MOODS[moodOf(cur)];el.innerHTML=`<b>${esc(cur.name)}</b><i>${esc(M.label)}</i>${cur.tavName?`<span>Quests at ${esc(cur.tavName)}</span>`:''}`;el.classList.remove('on');void el.offsetWidth;el.classList.add('on');}catch(e){}},700);
+window.__AOCDBG={get TOWNS(){return TOWNS;},get P(){return P;},get DOORS(){return DOORS;},get TAVR(){return TAVR;},get ROOMS(){return ROOMS;},enterRoom:d=>enterRoom(d),exitRoom:()=>exitRoom(),moodOf,tavVariant,groundAt:(x,z,y)=>{const s=SKYQY;SKYQY=y===undefined?null:y;try{return groundAt(x,z);}finally{SKYQY=s;}},get camera(){return camera;},nearestInteract:()=>nearestInteract(),useSpot:s=>useSpot(s),setTime:v=>{gameTime=v;},onWay:(x,z,r)=>onWay(x,z,r),structNear:(x,z,r)=>structNear(x,z,r),setCam:(y,p,d)=>{camYaw=y;camPitch=p;camDist=d;P.snapCam=true;}};
+
 function buildTavern(cx,cz){const b=new VB(),wb=new VB();const R0={cx,cz,w:20,d:16,h:6,wall:'#cdb892',floor:'#7a5a3a',light:2.2,cam:7,name:dr=>`${dr.town.name} inn`,title:dr=>`The common room of the ${dr.town.name} inn. It smells of ale and toasted cheese.`};roomShell(b,wb,R0);
  const bz=cz-8+3.2;b.add(GB.box,'#6a4426',TM(cx-3.5,0,bz,9,1.3,1),'#4a2e18');b.add(GB.box,'#8a5a32',TM(cx-3.5,1.3,bz,9.4,.12,1.3));for(let i=0;i<10;i++)addCol(cx-8+i,bz,.6);
  for(const y of[1.6,2.5,3.4]){b.add(GB.box,'#5a3a20',TM(cx-3.5,y,cz-8+.5,9,.1,.6));for(let i=0;i<12;i++)b.add(GB.cyl,['#3a6a3a','#6a2a2a','#2a3a6a','#8a6a2a'][i%4],TM(cx-7.7+i*.75,y+.1,cz-8+.5,.12,.45,.12));}
@@ -3685,7 +3998,7 @@ function buildThrone(k,cx,cz){const st=STY[k+1];const b=new VB(),wb=new VB();con
  new NPC({kind:'recruiter',k,x:cx+4.6,z:dz+1,name:mouseName(),title:'Chancellor '+pick(LAST),coat:K[k].coat,trim:'#e2b84a',hat:'tricorn',hatCol:'#1d1712',officer:true,epaulettes:true,pants:'#e9e2d2',still:true,yaw:-.5,yaw0:-.5,town:capitalOf(k)});
  finishRoom(b,wb,R0);ROOMS['throne'+k]=R0;}
 function finishRoom(b,wb,R0){const m=new THREE.Mesh(b.geometry(),archMat);m.castShadow=true;m.receiveShadow=true;scene.add(m);if(wb.p.length)scene.add(new THREE.Mesh(wb.geometry(),roomWin));}
-function buildInteriors(){buildHouseRoom(ROOMX,0);buildTavern(ROOMX,150);buildMyHouse(ROOMX,900);buildFortress(ROOMX,1100);buildCouncil(ROOMX,1650);buildAssembly(ROOMX,2000);buildAsmOffices(ROOMX,2200);buildAsmDining(ROOMX,2300);buildAsmAlliance(ROOMX,2400);buildAsmLibrary(ROOMX,2500);buildBlocRooms();initRegiments();initNavy();buildPirates();buildDungeons();buildWreck();buildFrontier();buildManorRoom(ROOMX,3000);buildFang();buildRailways();buildCourtRoom(ROOMX,4100);buildCourthouses();buildValdris();buildZipLines();buildWrecks();buildRelics();for(let i=0;i<OUTN.length;i++)spawnOutlaw(i);buildShopRoom(ROOMX,4300);buildTownHallRoom(ROOMX,4450);buildChapelRoom(ROOMX,4600);buildBankRoom(ROOMX,4750);buildLibraryRoom(ROOMX,4900);buildBarracksRoom(ROOMX,5050);buildCivics();DOORS.push(...LATEDOORS);LATEDOORS.length=0;buildIce();buildRacecourse();buildCoastFort();buildGreatTrail();buildParks();buildClimbs();buildMintsPrisons();buildMintRoom(ROOMX,5850);buildPrisonRoom(ROOMX,6050);buildCanal();buildSprings();buildWayInns();buildExileIsles();buildExileRooms();buildDriftTemple();buildUncharted();buildKeyBridges();buildKeysHub();buildStadium();buildStrip();{const fo=TOWNS.find(t=>t.name==='Fortuna');if(fo){const a=(fo.ga||0)+2.4;const x=fo.x+Math.cos(a)*fo.r*.5,z=fo.z+Math.sin(a)*fo.r*.5;const n=new NPC({kind:'gbr',k:-1,x,z,name:'Commodore Gusty Puffpaw',title:'Marshal of the Great Balloon Race',coat:'#3a8ac0',trim:'#ffcc33',hat:'bicorne',hatCol:'#1d1712',still:true,yaw:0,yaw0:0});n.town=fo;LANDMARKS.push({name:'the Great Balloon Race launch field',x,z,r:12});const bb=makeBalloon(1);bb.position.set(x+8,heightAt(x+8,z),z);scene.add(bb);}}buildCasinos();buildCasinoRoom(ROOMX,6450);buildDenRoom(ROOMX,7050);olyBuild();buildMuseums();buildMuseumRoom(ROOMX,6250);buildHall();buildWarLib();buildWarLibRoom(ROOMX,5250);buildClubs();buildClubRoom(ROOMX,5450);buildPSS();buildPSSRooms(ROOMX,5650);{const g=TOWNS.find(t=>t.nation==='frontier'&&t.type==='town');if(g){let ax=g.x+10,az=g.z-8,ay=0;const st=STATIONS.find(q=>q.town===g);if(st){const a=Math.atan2(st.z-g.z,st.x-g.x);const bx=st.x-Math.cos(a)*6.2,bz=st.z-Math.sin(a)*6.2;ax=bx-Math.sin(a)*3.6;az=bz+Math.cos(a)*3.6;ay=a;const sb=new VB();const sy=heightAt(ax,az);sb.add(GB.box,'#5a3a20',TM(ax-Math.sin(a)*1.6,sy,az+Math.cos(a)*1.6,.16,2.6,.16));sb.add(GB.box,'#efe6cf',TM(ax-Math.sin(a)*1.6,sy+2.1,az+Math.cos(a)*1.6,2,.7,.08,0,-a,0),'#c8bfa8');sb.add(GB.box,'#6a4a2c',TM(ax+Math.cos(a)*1.2,sy,az+Math.sin(a)*1.2,1.8,1,.9,0,-a,0));scene.add(new THREE.Mesh(sb.geometry(),archMat));}const n=new NPC({kind:'landoffice',k:-1,x:ax,z:az,name:mouseName(),title:'Land agent '+pick(LAST),coat:'#6a4a2a',trim:'#e8d6a8',hat:'wide',hatCol:'#3a2a1a',still:true,yaw:0,yaw0:0});n.town=g;}}{const cr=TOWNS.find(t=>t.type==='market');for(const[q,ct,ttl]of[[[-44,22],'shoot','Contest master '+pick(LAST)],[[40,-30],'race','Race marshal '+pick(LAST)]]){const n=new NPC({kind:'contest',k:-1,x:cr.x+q[0],z:cr.z+q[1],name:mouseName(),title:ttl,coat:'#7a2a2a',trim:'#d9b24a',hat:'tricorn',hatCol:'#1d1712',still:true,yaw:0,yaw0:0});n.contest=ct;n.town=cr;}}for(let k=0;k<4;k++)buildThrone(k,ROOMX,7300+k*150);}
+function buildInteriors(){buildTavernRooms();buildHouseRoom(ROOMX,0);buildTavern(ROOMX,150);buildMyHouse(ROOMX,900);buildFortress(ROOMX,1100);buildCouncil(ROOMX,1650);buildAssembly(ROOMX,2000);buildAsmOffices(ROOMX,2200);buildAsmDining(ROOMX,2300);buildAsmAlliance(ROOMX,2400);buildAsmLibrary(ROOMX,2500);buildBlocRooms();initRegiments();initNavy();buildPirates();buildDungeons();buildWreck();buildFrontier();buildManorRoom(ROOMX,3000);buildFang();buildRailways();buildCourtRoom(ROOMX,4100);buildCourthouses();buildValdris();buildZipLines();buildWrecks();buildRelics();for(let i=0;i<OUTN.length;i++)spawnOutlaw(i);buildShopRoom(ROOMX,4300);buildTownHallRoom(ROOMX,4450);buildChapelRoom(ROOMX,4600);buildBankRoom(ROOMX,4750);buildLibraryRoom(ROOMX,4900);buildBarracksRoom(ROOMX,5050);buildCivics();DOORS.push(...LATEDOORS);LATEDOORS.length=0;buildIce();buildRacecourse();buildCoastFort();buildGreatTrail();buildParks();buildClimbs();buildMintsPrisons();buildMintRoom(ROOMX,5850);buildPrisonRoom(ROOMX,6050);buildCanal();buildSprings();buildWayInns();buildExileIsles();buildExileRooms();buildDriftTemple();buildUncharted();buildKeyBridges();buildKeysHub();buildStadium();buildStrip();{const fo=TOWNS.find(t=>t.name==='Fortuna');if(fo){const a=(fo.ga||0)+2.4;const x=fo.x+Math.cos(a)*fo.r*.5,z=fo.z+Math.sin(a)*fo.r*.5;const n=new NPC({kind:'gbr',k:-1,x,z,name:'Commodore Gusty Puffpaw',title:'Marshal of the Great Balloon Race',coat:'#3a8ac0',trim:'#ffcc33',hat:'bicorne',hatCol:'#1d1712',still:true,yaw:0,yaw0:0});n.town=fo;LANDMARKS.push({name:'the Great Balloon Race launch field',x,z,r:12});const bb=makeBalloon(1);bb.position.set(x+8,heightAt(x+8,z),z);scene.add(bb);}}buildCasinos();buildCasinoRoom(ROOMX,6450);buildDenRoom(ROOMX,7050);olyBuild();buildMuseums();buildMuseumRoom(ROOMX,6250);buildHall();buildWarLib();buildWarLibRoom(ROOMX,5250);buildClubs();buildClubRoom(ROOMX,5450);buildPSS();buildPSSRooms(ROOMX,5650);{const g=TOWNS.find(t=>t.nation==='frontier'&&t.type==='town');if(g){let ax=g.x+10,az=g.z-8,ay=0;const st=STATIONS.find(q=>q.town===g);if(st){const a=Math.atan2(st.z-g.z,st.x-g.x);const bx=st.x-Math.cos(a)*6.2,bz=st.z-Math.sin(a)*6.2;ax=bx-Math.sin(a)*3.6;az=bz+Math.cos(a)*3.6;ay=a;const sb=new VB();const sy=heightAt(ax,az);sb.add(GB.box,'#5a3a20',TM(ax-Math.sin(a)*1.6,sy,az+Math.cos(a)*1.6,.16,2.6,.16));sb.add(GB.box,'#efe6cf',TM(ax-Math.sin(a)*1.6,sy+2.1,az+Math.cos(a)*1.6,2,.7,.08,0,-a,0),'#c8bfa8');sb.add(GB.box,'#6a4a2c',TM(ax+Math.cos(a)*1.2,sy,az+Math.sin(a)*1.2,1.8,1,.9,0,-a,0));scene.add(new THREE.Mesh(sb.geometry(),archMat));}const n=new NPC({kind:'landoffice',k:-1,x:ax,z:az,name:mouseName(),title:'Land agent '+pick(LAST),coat:'#6a4a2a',trim:'#e8d6a8',hat:'wide',hatCol:'#3a2a1a',still:true,yaw:0,yaw0:0});n.town=g;}}{const cr=TOWNS.find(t=>t.type==='market');for(const[q,ct,ttl]of[[[-44,22],'shoot','Contest master '+pick(LAST)],[[40,-30],'race','Race marshal '+pick(LAST)]]){const n=new NPC({kind:'contest',k:-1,x:cr.x+q[0],z:cr.z+q[1],name:mouseName(),title:ttl,coat:'#7a2a2a',trim:'#d9b24a',hat:'tricorn',hatCol:'#1d1712',still:true,yaw:0,yaw0:0});n.contest=ct;n.town=cr;}}for(let k=0;k<4;k++)buildThrone(k,ROOMX,7300+k*150);}
 function enterRoom(dr){let key=dr.room;if(['shopint','townhall','chapel','bank','library2','barracks','club','mint','prison','museum','casino'].includes(key))enterCivic(dr);if(key==='museum')refreshMuseum();if(key==='court'){COURT.k=dr.k>=0?dr.k:0;if(COURT.flag)COURT.flag.material=FLAGMAT[COURT.k+1];}if(dr.manor&&!(P.estate&&TOWNS[P.estate.town]===dr.town)){toast('The gates are locked. This manor is private.');return;}if(dr.room==='house'&&ownsHouse(dr.i))key='myhouse';
  if(dr.room==='fortress'){if(!P.admin){toast('The doors are barred. This is the private residence of the realm’s admin.');return;}if(dr.k!==govK()){toast(`This residence belongs to the ${K[dr.k].name} crown. Yours is in ${capitalOf(govK()).name}.`);return;}}
  const R0=ROOMS[key];if(!R0)return;if(key==='myhouse')applyDecor();fade(()=>{P.inside={room:R0,door:dr};
@@ -4387,7 +4700,7 @@ function buildCavern(cx,cz){const b=new VB(),wb=new VB();const w=150,d=120,h=38;
  b.add(GB.box,'#8a8698',TM(hx,1.2,hz-2,34,15,12),'#5a5668');for(let q=-15;q<=15;q+=3){b.add(GB.cyl,'#d8d4e4',TM(hx+q,1.2,hz+4.6,.6,13,.6),'#a8a4b8');addCol(hx+q,hz+4.6,.7);}b.add(GB.box,'#b8b4c8',TM(hx,14.2,hz+4.6,34,1.2,1.8));b.add(GB.prism,'#9894a8',TM(hx,15.4,hz+4.6,34.4,3,2.2,0,0,0));
  for(let r2=0;r2<3;r2++)for(let q=-14;q<=14;q+=4)wb.add(GB.boxc,'#000',TM(hx+q,4+r2*3.6,hz+4.05,1.6,2.2,.1));b.add(GB.box,'#14121a',TM(hx,1.2,hz+4.05,4,6,.2));b.add(GB.box,gold,TM(hx,7.3,hz+4.1,4.6,.3,.2));addCol(hx,hz-2,17);
  for(let k=0;k<4;k++){const m=new THREE.Mesh(new THREE.PlaneGeometry(2.2,5),FLAGMAT[k+1]);m.position.set(hx-12+k*8,9,hz+4.15);scene.add(m);}{const m=new THREE.Mesh(new THREE.PlaneGeometry(4,6),FLAGMAT[9]);m.position.set(hx,18,hz+5.8);scene.add(m);}
- {const c2=document.createElement('canvas');c2.width=512;c2.height=96;const x2=c2.getContext('2d');x2.fillStyle='#14121a';x2.fillRect(0,0,512,96);x2.strokeStyle='#d9b24a';x2.lineWidth=6;x2.strokeRect(4,4,504,88);x2.fillStyle='#9fe0ff';x2.font='700 40px Cinzel, Georgia, serif';x2.textAlign='center';x2.fillText('LEAGUE COMMAND',256,62);const m=new THREE.Mesh(new THREE.PlaneGeometry(14,2.6),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c2)}));m.position.set(hx,12.4,hz+4.2);scene.add(m);}
+ {const c2=document.createElement('canvas');c2.width=512;c2.height=96;const x2=c2.getContext('2d');x2.fillStyle='#14121a';x2.fillRect(0,0,512,96);x2.strokeStyle='#d9b24a';x2.lineWidth=6;x2.strokeRect(4,4,504,88);x2.fillStyle='#9fe0ff';x2.font='40px UnifrakturMaguntia, Old Standard TT, Georgia, serif';x2.textAlign='center';x2.fillText('LEAGUE COMMAND',256,62);const m=new THREE.Mesh(new THREE.PlaneGeometry(14,2.6),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c2)}));m.position.set(hx,12.4,hz+4.2);scene.add(m);}
  for(const sx of[-1,1]){b.add(GB.cyl,'#5a5e66',TM(hx+sx*19,1.2,hz-4,.3,24,.3));b.add(GB.box,'#c9a24a',TM(hx+sx*19,25,hz-4,2.4,.2,.2));addGlow(hx+sx*19,25.4,hz-4,3,0xff5a4a,'lamp');}
  R0.spots.push({x:hx,z:hz+8.6,label:'Enter the League of Kingdoms command centre',type:'goroom',key:'lcc'});
  for(const sx of[-1,1])townNPC(T0,'guard',hx+sx*4,hz+9,{still:true,yaw:0,yaw0:0,title:'League warden'});
@@ -5865,7 +6178,7 @@ function buildBarracksRoom(cx,cz){const{b,wb,R0}=interiorBase(cx,cz,32,20,8,'#d8
  b.add(GB.box,'#4a2c16',TM(cx,0,cz,6,1,2));for(let i=0;i<4;i++)b.add(GB.box,'#efe6cf',TM(cx-2+i*1.3,1.02,cz,.8,.02,1));addCol(cx,cz,2.6);roomFlag(R0,cx-12,5,cz-9.6);roomFlag(R0,cx+12,5,cz-9.6);
  civicKeeper(R0,{kind:'recruiter',name:'Sergeant '+pick(LAST),title:'Drill sergeant',coat:'#6a2a2a',trim:'#e8e0cc',hat:'tricorn',hatCol:'#1d1712',musket:true,x:cx,z:cz+2,yaw:PI,yaw0:PI});civicKeeper(R0,{kind:'general',name:'General',title:'A famous general',coat:'#3a2a2a',trim:'#d9b24a',hat:'bicorne',hatCol:'#1d1712',officer:true,epaulettes:true,musket:true,x:cx-6,z:cz-1,yaw:PI/2,yaw0:PI/2});civicKeeper(R0,{kind:'trainer',name:'Master-at-arms '+pick(LAST),title:'Master-at-arms',coat:'#3a3a40',trim:'#c9a24a',musket:true,x:cx+6,z:cz-1,yaw:-PI/2,yaw0:-PI/2});
  for(let i=0;i<4;i++)civicKeeper(R0,{kind:'citizen',name:'Private '+pick(LAST),coat:'#5a3a2a',x:cx-12+i*8,z:cz+(i%2?7:-7),yaw:0,yaw0:0,sit:true,sitY:.75});finishRoom(b,wb,R0);ROOMS.barracks=R0;}
-function civicSign(text,col){const c=document.createElement('canvas');c.width=512;c.height=96;const x=c.getContext('2d');x.fillStyle=col||'#1f2433';x.fillRect(0,0,512,96);x.strokeStyle='#d9b24a';x.lineWidth=6;x.strokeRect(4,4,504,88);x.fillStyle='#f2d77a';x.font='700 44px Cinzel, Georgia, serif';x.textAlign='center';x.fillText(text,256,64);return new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c)});}
+function civicSign(text,col){const c=document.createElement('canvas');c.width=512;c.height=96;const x=c.getContext('2d');x.fillStyle=col||'#1f2433';x.fillRect(0,0,512,96);x.strokeStyle='#d9b24a';x.lineWidth=6;x.strokeRect(4,4,504,88);x.fillStyle='#f2d77a';x.font='44px UnifrakturMaguntia, Old Standard TT, Georgia, serif';x.textAlign='center';x.fillText(text,256,64);return new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c)});}
 function buildCivic(t,kind){const sp=manorSpot(t);if(!sp)return;const b=new VB(),wb=new VB();const y=heightAt(sp.x,sp.z);const ry=Math.atan2(t.x-sp.x,t.z-sp.z);const f=FR(sp.x,y,sp.z,ry);const st=STY[t.k+1];let fd=6,label='';
  if(kind==='bank'){b.add(GB.box,st.stone,L(f,0,-1,0,14,1.6,11));b.add(GB.box,'#efe8da',L(f,0,.6,-1,12,8,8),'#d2cab8');for(let q=-4.5;q<=4.5;q+=3)b.add(GB.cyl,'#fbf8f0',L(f,q,.6,4,.5,7.4,.5),'#d8d0c0');b.add(GB.box,'#efe8da',L(f,0,8,4,13,.8,2));b.add(GB.prism,'#e0d8c8',L(f,0,8.8,4,13.2,2.4,2.2,0,0,0),'#c8c0b0');b.add(GB.box,'#3e2a1a',L(f,0,.6,3.02,2.4,4,.12));fd=5;label='ROYAL BANK';}
  else if(kind==='library'){b.add(GB.box,st.stone,L(f,0,-1,0,15,1.6,12));b.add(GB.box,'#9a5a3a',L(f,0,.6,0,13,9,10),'#6a3a22');b.add(GB.hemi,'#4a7a6a',L(f,0,9.6,0,4.6,4.6,4.6));b.add(GB.box,'#efe6cf',L(f,0,9.6,0,13.4,.6,10.4));for(let q=-4.5;q<=4.5;q+=3)wb.add(GB.boxc,'#000',L(f,q,4,5.02,1.4,4.4,.1));b.add(GB.box,'#3e2a1a',L(f,0,.6,5.04,2.2,3.8,.12));fd=6;label='ROYAL LIBRARY';}
@@ -6113,7 +6426,7 @@ function buildAirports(){const b=new VB(),wb=new VB();const list=[...[0,1,2,3].m
   // clock tower and sign
   b.add(GB.box,st.wall,L(f,TW/2-4,.3,TZ+TD/2-4,6,26,6),shadeHex(st.wall,.8));b.add(GB.pyr,st.roofType==='snow'?'#46607e':st.roof,L(f,TW/2-4,26.3,TZ+TD/2-4,5,5,5));b.add(GB.cylc,'#f4efe4',L(f,TW/2-4,21,TZ+TD/2-.95,1.8,1.8,.15,PI/2,0,0));b.add(GB.box,'#1d1712',L(f,TW/2-4,21.5,TZ+TD/2-.85,.12,1.3,.08));b.add(GB.box,'#1d1712',L(f,TW/2-4+.4,21,TZ+TD/2-.85,.9,.12,.08));
   {const p=new V3(TW/2-4,0,TZ+TD/2-4).applyMatrix4(f);addCol(p.x,p.z,4);}
-  {const c=document.createElement('canvas');c.width=512;c.height=96;const x2=c.getContext('2d');x2.fillStyle='#1f2433';x2.fillRect(0,0,512,96);x2.strokeStyle='#d9b24a';x2.lineWidth=6;x2.strokeRect(4,4,504,88);x2.fillStyle='#f2d77a';x2.font='700 46px Cinzel, Georgia, serif';x2.textAlign='center';x2.fillText(`${t.name.toUpperCase()} AIRSHIP PORT`.slice(0,26),256,64);const m=new THREE.Mesh(new THREE.PlaneGeometry(18,3.4),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c)}));const p=new V3(-3,9.9,TZ+TD/2+.42).applyMatrix4(f);m.position.set(p.x,y+9.9,p.z);m.rotation.y=ry;scene.add(m);}
+  {const c=document.createElement('canvas');c.width=512;c.height=96;const x2=c.getContext('2d');x2.fillStyle='#1f2433';x2.fillRect(0,0,512,96);x2.strokeStyle='#d9b24a';x2.lineWidth=6;x2.strokeRect(4,4,504,88);x2.fillStyle='#f2d77a';x2.font='46px UnifrakturMaguntia, Old Standard TT, Georgia, serif';x2.textAlign='center';x2.fillText(`${t.name.toUpperCase()} AIRSHIP PORT`.slice(0,26),256,64);const m=new THREE.Mesh(new THREE.PlaneGeometry(18,3.4),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c)}));const p=new V3(-3,9.9,TZ+TD/2+.42).applyMatrix4(f);m.position.set(p.x,y+9.9,p.z);m.rotation.y=ry;scene.add(m);}
   // interior: ticket hall
   b.add(GB.box,'#5a361c',L(f,0,0,TZ-4,14,1.2,1.4),'#3a2414');b.add(GB.box,'#d9b24a',L(f,0,1.2,TZ-4,14.2,.1,1.6));for(const q of[-5,0,5])b.add(GB.box,'#efe6cf',L(f,q,1.3,TZ-4.2,1.2,.6,.06));{const p=new V3(0,0,TZ-4).applyMatrix4(f);addCol(p.x,p.z,3.5);const p2=new V3(-5,0,TZ-4).applyMatrix4(f);addCol(p2.x,p2.z,3);const p3=new V3(5,0,TZ-4).applyMatrix4(f);addCol(p3.x,p3.z,3);}
   b.add(GB.box,'#1a1c22',L(f,0,4,TZ-TD/2+.45,12,4,.12));for(let r=0;r<5;r++){b.add(GB.box,'#f2d77a',L(f,-3,4.6+r*.65,TZ-TD/2+.53,5,.18,.04));b.add(GB.box,'#9fd0ff',L(f,3.5,4.6+r*.65,TZ-TD/2+.53,2.5,.18,.04));}
@@ -6689,7 +7002,7 @@ function backSpot(R0,x,z,yaw,key,lab){R0.arrive={x,z,yaw};R0.entry={x,z};R0.exit
 const MFAV=[0,0,0,0];
 function blocEmblem(b,cx,y,z,cfg){const c=document.createElement('canvas');c.width=512;c.height=256;const x=c.getContext('2d');x.fillStyle='#1f2433';x.fillRect(0,0,512,256);x.strokeStyle='#d9b24a';x.lineWidth=10;x.strokeRect(8,8,496,240);
  const cols=cfg.members.map(m=>typeof m==='number'?K[m].coat:NATIONS[m].coat);x.fillStyle=cols[0];x.beginPath();x.moveTo(256,40);x.arc(256,112,72,-PI/2,PI/2,true);x.fill();x.fillStyle=cols[1];x.beginPath();x.moveTo(256,40);x.arc(256,112,72,-PI/2,PI/2,false);x.fill();x.strokeStyle='#d9b24a';x.lineWidth=6;x.beginPath();x.arc(256,112,74,0,TAU);x.stroke();
- x.fillStyle='#f2d77a';x.font='700 38px Cinzel, Georgia, serif';x.textAlign='center';x.fillText(cfg.name.toUpperCase(),256,226);const m=new THREE.Mesh(new THREE.PlaneGeometry(9,4.5),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c)}));m.position.set(cx,y,z);scene.add(m);b.add(GB.box,'#d9b24a',TM(cx,y-2.55,z-.06,9.4,4.9+.2,.1));}
+ x.fillStyle='#f2d77a';x.font='38px UnifrakturMaguntia, Old Standard TT, Georgia, serif';x.textAlign='center';x.fillText(cfg.name.toUpperCase(),256,226);const m=new THREE.Mesh(new THREE.PlaneGeometry(9,4.5),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c)}));m.position.set(cx,y,z);scene.add(m);b.add(GB.box,'#d9b24a',TM(cx,y-2.55,z-.06,9.4,4.9+.2,.1));}
 function potPalm(b,x,z,s){b.add(GB.cyl,'#8a5a3a',TM(x,0,z,.7*s,1*s,.7*s),'#5a3a20');b.add(GB.cyl,'#6a4a2a',TM(x,1*s,z,.18*s,3.2*s,.18*s));for(let q=0;q<7;q++){const a=q/7*TAU;b.add(GB.box,'#3f8a3a',TM(x+Math.cos(a)*1.2*s,4.1*s,z+Math.sin(a)*1.2*s,.3*s,.12*s,2.6*s,.5,-a+PI/2,0),'#2a5228');}addCol(x,z,1*s);}
 function buildBlocRoom(cx,cz,cfg){const b=new VB(),wb=new VB();const w=36,d=30,h=13,gold='#d9b24a';
  const R0={cx,cz,w,d,h,wall:cfg.wall,floor:cfg.oak,light:3.8,cam:11,noWin:true,spots:[],name:()=>cfg.name,title:()=>cfg.title};wingShell(b,wb,R0,cfg.oak,cfg.oakL);
@@ -7117,7 +7430,7 @@ function openGazette(){const day=Math.floor(gameTime);const hl=NEWS[0]?NEWS[0].m
  <h4>Market report</h4>${tips.slice(0,5).map(x=>`<p><b>${GOODS[x.g].name}:</b> buy in ${esc(x.bt.name)} for ${x.bp}, sell in ${esc(x.st.name)} for ${x.sp}.</p>`).join('')}
  <h4>Weather</h4><p>${weather[day%weather.length]}</p>
  <h4>Guilds are hiring</h4>${Object.keys(GUILDS).filter(k=>k!=='traders').map(k=>`<p><b>${GUILDS[k].name}</b>, ${esc(GUILDS[k].townName||GUILDS[k].town)}. ${esc(GUILDS[k].ad)}${GUILDS[k].fee?` Joining fee ${GUILDS[k].fee} gold.`:' No fee.'}</p>`).join('')}
- <h4>Classifieds</h4>${houses.map(t=>`<p><b>House for sale</b> in ${esc(t.name)}, ${HOUSEP[t.type]||600} gold. Ask at the inn.</p>`).join('')}${camps.length?`<p><b>Bounties:</b> ${camps.length} bandit camps still trouble the roads. Rewards at every job board.</p>`:''}<p><b>Lost:</b> one wheel of aged cheddar, answers to nothing. Reward offered at the Cheddar &amp; Anchor.</p><p><b>For hire:</b> balloon passages from every city port. Officers fly free.</p></div></div>`);}
+ <h4>Classifieds</h4>${houses.map(t=>`<p><b>House for sale</b> in ${esc(t.name)}, ${HOUSEP[t.type]||600} gold. Ask at the inn.</p>`).join('')}${camps.length?`<p><b>Bounties:</b> ${camps.length} bandit camps still trouble the roads. Rewards on every tavern quest board.</p>`:''}<p><b>Lost:</b> one wheel of aged cheddar, answers to nothing. Reward offered at the Cheddar &amp; Anchor.</p><p><b>For hire:</b> balloon passages from every city port. Officers fly free.</p></div></div>`);}
 function openWardrobe(){const L0=P.look;const sw=(arr,key,lab)=>`<div style="margin:6px 0 10px"><div class="psub" style="margin:0 0 4px">${lab}</div><div class="sw">${arr.map(c=>`<button data-k="${key}" data-v="${c}" style="background:${c};border-color:${L0[key]===c?'#f0cf7a':'rgba(127,127,127,.5)'}" class="${L0[key]===c?'on':''}" aria-label="${lab} ${c}"></button>`).join('')}</div></div>`;
  openModal(`<h2 class="ptitle" style="margin:0 0 4px">Wardrobe</h2><p class="psub">Your changes show on your mouse straight away. Open the wardrobe any time with K.${P.army>=0||P.ruler>=0?' While you serve, your uniform covers your own clothes; your fur and size always show.':''}</p>
  ${sw(FURX,'fur','Fur')}${sw(COATS,'coat','Coat')}${sw(TRIMS,'trim','Shirt and trim')}${sw(PANTSC,'pants','Breeches')}
@@ -7567,7 +7880,7 @@ function drawMarkers(ctx,s,tr,scale){
  if(window.AOC_HOOK&&window.AOC_HOOK.mapMarkers)try{window.AOC_HOOK.mapMarkers(ctx,tr,scale);}catch(e){}
  ctx.restore();}
 function drawMap(cv,labels){const ctx=cv.getContext('2d'),s=cv.width;ctx.fillStyle='#163248';ctx.fillRect(0,0,s,s);if(CURV){const ms=mapImg.width;const x0=(CURV.cx-CURV.span/2+HALF)/W*ms,z0=(CURV.cz-CURV.span/2+HALF)/W*ms,sw=CURV.span/W*ms;const cx0=Math.max(0,x0),cz0=Math.max(0,z0),cx1=Math.min(ms,x0+sw),cz1=Math.min(ms,z0+sw);if(cx1>cx0&&cz1>cz0){ctx.imageSmoothingEnabled=true;ctx.drawImage(mapImg,cx0,cz0,cx1-cx0,cz1-cz0,(cx0-x0)/sw*s,(cz0-z0)/sw*s,(cx1-cx0)/sw*s,(cz1-cz0)/sw*s);}}else ctx.drawImage(mapImg,0,0,s,s);
- if(labels){ctx.textAlign='center';TOWNS.forEach(t=>{const big=t.type==='capital'||t.type==='market';ctx.font=`${big?700:500} ${Math.round(s/(big?44:62))}px Cinzel, Georgia, serif`;const p=w2m(t.x,t.z,s);ctx.lineWidth=4;ctx.strokeStyle='rgba(10,14,24,.85)';ctx.strokeText(t.name,p[0],p[1]-12);ctx.fillStyle=big?'#ffffff':'#e9e2cc';ctx.fillText(t.name,p[0],p[1]-12);});
+ if(labels){ctx.textAlign='center';TOWNS.forEach(t=>{const big=t.type==='capital'||t.type==='market';ctx.font=`${big?700:500} ${Math.round(s/(big?44:62))}px Old Standard TT, Georgia, serif`;const p=w2m(t.x,t.z,s);ctx.lineWidth=4;ctx.strokeStyle='rgba(10,14,24,.85)';ctx.strokeText(t.name,p[0],p[1]-12);ctx.fillStyle=big?'#ffffff':'#e9e2cc';ctx.fillText(t.name,p[0],p[1]-12);});
   ctx.font=`italic ${Math.round(s/40)}px Alegreya, Georgia, serif`;K.forEach(k=>{const x=Math.cos(k.ang)*900*WSC,z=Math.sin(k.ang)*900*WSC;const p=w2m(x,z,s);ctx.strokeText(k.realm,p[0],p[1]);ctx.fillStyle='#ffe2a0';ctx.fillText(k.realm,p[0],p[1]);});
   ctx.font=`600 italic ${Math.round(s/52)}px Alegreya, Georgia, serif`;DEEPWOODS.forEach(Z=>{const p=w2m(Z.x,Z.z,s);ctx.lineWidth=3;ctx.strokeStyle='rgba(8,24,10,.85)';ctx.strokeText(Z.name.replace(/^the /,'The '),p[0],p[1]);ctx.fillStyle='#b8f0a0';ctx.fillText(Z.name.replace(/^the /,'The '),p[0],p[1]);});if(CAVE.x!==undefined){const p=w2m(CAVE.x,CAVE.z,s);ctx.strokeText('Glimmerdeep (underground, League)',p[0],p[1]-14);ctx.fillStyle='#bfe8ff';ctx.fillText('Glimmerdeep (underground, League)',p[0],p[1]-14);}
   {const p=w2m(FANG.x,FANG.z,s);ctx.strokeText('Fanghold Isle (Iron Fang)',p[0],p[1]+FANG.r/W*s+16);ctx.fillStyle='#ff9a8a';ctx.fillText('Fanghold Isle (Iron Fang)',p[0],p[1]+FANG.r/W*s+16);}
@@ -7583,7 +7896,7 @@ function drawMap(cv,labels){const ctx=cv.getContext('2d'),s=cv.width;ctx.fillSty
 function drawMini(){const s=mini.width,span=420;const ctx=mctx;ctx.save();ctx.clearRect(0,0,s,s);ctx.beginPath();ctx.arc(s/2,s/2,s/2,0,TAU);ctx.clip();ctx.fillStyle='#163248';ctx.fillRect(0,0,s,s);
  const ms=mapImg.width;const sx=(P.pos.x-span/2+HALF)/W*ms,sz=(P.pos.z-span/2+HALF)/W*ms,sw=span/W*ms;ctx.drawImage(mapImg,sx,sz,sw,sw,0,0,s,s);
  const tr=(x,z)=>[(x-P.pos.x)/span*s+s/2,(z-P.pos.z)/span*s+s/2];drawMarkers(ctx,s,tr,1.6);
- ctx.fillStyle='#f6efd9';ctx.font='700 24px Cinzel, serif';ctx.textAlign='center';ctx.fillText('N',s/2,30);ctx.restore();}
+ ctx.fillStyle='#f6efd9';ctx.font='700 24px Old Standard TT, serif';ctx.textAlign='center';ctx.fillText('N',s/2,30);ctx.restore();}
 let hudT=0,lastOwn=-1;
 // ===== big region title card when you arrive somewhere new =====
 const RCARD={cur:'',since:0,shown:{}};
@@ -8038,7 +8351,7 @@ function bootSync(){
  finishVegetation();try{realismInit();}catch(e){console.warn(e);}bootDone();}
 let TSNAP=true;
 function bootDone(){TSNAP=true;flushHouses();{const L=$('loading');L.classList.add('ldout');setTimeout(()=>{L.classList.add('hidden');L.classList.remove('ldout');},950);}$('title').classList.remove('hidden');setupTitle();state='title';clock.getDelta();loop();
- if(typeof location!=='undefined'&&(location.hash||'').toLowerCase().includes('trailer')){const ov=document.createElement('button');ov.id='trailerGo';ov.textContent='▶  Play the Age of Crowns trailer';ov.style.cssText='position:fixed;inset:0;margin:auto;width:min(80vw,520px);height:120px;z-index:80;font:700 clamp(20px,3vw,30px) Cinzel,Georgia,serif;color:#f4ecd8;background:rgba(10,12,20,.82);border:2px solid #d9b24a;border-radius:16px;cursor:pointer;box-shadow:0 10px 40px rgba(0,0,0,.6)';ov.onclick=()=>{ov.remove();startTrailer();};document.body.appendChild(ov);}}
+ if(typeof location!=='undefined'&&(location.hash||'').toLowerCase().includes('trailer')){const ov=document.createElement('button');ov.id='trailerGo';ov.textContent='▶  Play the Age of Crowns trailer';ov.style.cssText='position:fixed;inset:0;margin:auto;width:min(80vw,520px);height:120px;z-index:80;font:700 clamp(20px,3vw,30px) Old Standard TT,Georgia,serif;color:#f4ecd8;background:rgba(10,12,20,.82);border:2px solid #d9b24a;border-radius:16px;cursor:pointer;box-shadow:0 10px 40px rgba(0,0,0,.6)';ov.onclick=()=>{ov.remove();startTrailer();};document.body.appendChild(ov);}}
 
 const LD_TIPS=['Press M for the map. Admins click anywhere on it to teleport; everyone else fast travels to towns they have visited.','Swear to a crown with the marshal in any capital, then climb the ranks of its army.','Press Enter to chat. Start a message with / for commands, like /w Name to whisper.','Board a moored ship with E, then sail between the kingdoms with W, A, S and D.','Royal balloons fly from every capital. Space rises, C sinks and E lands.','Innkeepers sell houses. Each house has one owner across the whole realm.','Elections, Parliament and the treasury are run by the players of each kingdom.','Press . (full stop) for the Realm panel: players, kingdom, army, events and property.','Caravans trade from their wagons on the high roads, and chapels let you rest.','Walk into any town with a gold lintel door and press E to go inside.'];
 let ldTipI=0,ldTipT=null;
